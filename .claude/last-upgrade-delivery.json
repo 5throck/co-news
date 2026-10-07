@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-10-07T17:19:27.471Z",
+  "files": [
+    ".claude/settings.json",
+    ".gitattributes",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "agents/pm.md",
+    "docs/co-news.context.md",
+    "docs/governance/agents/pm-gateway-workflow.md",
+    "docs/governance/agents/workflows.md",
+    "docs/procedure-schema-spec.md",
+    "scripts/SCRIPTS.md",
+    "template-version.txt",
+    "scripts/normalize-registry-provenance.ts"
+  ]
+}

@@ -78,10 +78,6 @@ Phase 1 is the only parallel stage (`financial-analyst` + `legal-researcher` run
 
 <!-- END VARIANT-INJECT -->
 
-## Computational Integrity
-
-All numeric outputs in deliverables (aggregations, statistics, percentages, metrics) must be computed by executed code (bun/TypeScript scripts) — never by the AI performing arithmetic directly. High-precision or safety-critical domains (Class A: aerospace, precision control, regulated finance) require validated external tools. See `docs/context.md` § Computational Integrity Standards for the full policy; label AI estimates **approximate**.
-
 ## File Organization Policy
 
 Article deliverables live under `deliverables/`, one directory per assignment:
@@ -208,7 +204,6 @@ Co-News uses an 8-agent newsroom roster (1 orchestrator + 6 newsroom specialists
 | **visual-editor** | `agents/visual-editor.md` | Generates financial-infographic-svg visualizations from the narrative brief data | 5 |
 | **i18n-specialist** | `agents/i18n-specialist.md` | Owns locale configuration, locale-specific formatting, and text layout guidance | cross-cutting |
 <!-- END VARIANT-SECTION -->
-
 
 ### Dispatch Protocol
 
