@@ -1,0 +1,5 @@
+variant=co-news
+version=0.13.1
+platform=all
+country=KR
+created=2026-10-07T12:13:55.359Z
