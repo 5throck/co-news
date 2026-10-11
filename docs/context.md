@@ -27,14 +27,14 @@ This project follows the workspace-wide 3-Tier model architecture to decouple ag
 The mapping is immutable per generation:
 
 **Gemini Tier Mapping (3.x Generation):**
-- **High**: `gemini-3.1-pro` (Complex reasoning, planning, architecture)
-- **Medium**: `gemini-3.8-flash` (Orchestration, coordination, reviews, testing, QA)
-- **Low**: `gemini-3.8-flash` (Fast, repetitive execution)
+- **High**: `pro` (Complex reasoning, planning, architecture)
+- **Medium**: `flash` (Orchestration, coordination, reviews, testing, QA)
+- **Low**: `flash` (Fast, repetitive execution)
 
 **Claude Tier Mapping:**
-- **High**: `claude-opus-5-5`
-- **Medium**: `claude-sonnet-5-5`
-- **Low**: `claude-haiku-4-5`
+- **High**: `opus`
+- **Medium**: `sonnet`
+- **Low**: `haiku`
 
 Tier layering: the workspace-root PM and template PMs are all Medium (orchestration and coordination; workspace-root aligned to Medium 2026-09-15). Design-adjudication-heavy work dispatches to the architect or the High-tier design specialists. A variant whose PM must own design adjudication re-declares `tier: high` in its own `agents/pm.md` frontmatter.
 
