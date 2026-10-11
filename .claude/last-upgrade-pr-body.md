@@ -3,20 +3,14 @@
 Auto-composed from `.claude/last-upgrade-delivery.json` at delivery time — this body describes exactly the merged content.
 
 - Variant: co-news
-- Template: 0.14.0 → 0.16.0
-- Delivered: 33 file(s) at 2026-10-10T17:31:23.256Z
+- Template: 0.16.0 → 0.17.0
+- Delivered: 17 file(s) at 2026-10-11T17:41:42.348Z
 
 ### Delivery footprint
 
-- scripts/ — 16 file(s)
-- skills/ — 3 file(s)
-- .agents/ — 2 file(s)
-- .claude/ — 2 file(s)
-- .codex/ — 2 file(s)
-- .gemini/ — 2 file(s)
-- .hermes/ — 2 file(s)
-- (root) — 2 file(s)
-- .githooks/ — 1 file(s)
+- scripts/ — 12 file(s)
+- (root) — 3 file(s)
 - docs/ — 1 file(s)
+- .github/ — 1 file(s)
 
 _Full inventory: `.claude/last-upgrade-delivery.json` (dev-sync Step 3.9 auto-E5 diff attribution)._
