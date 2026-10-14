@@ -4,12 +4,13 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-10-15](2026-10-15.md) | chore(scripts): workspace sync (10 files) |
 | [2026-10-14](2026-10-14.md) | chore(scripts): workspace sync (26 files) |
 | [2026-10-13](2026-10-13.md) | chore(scripts): workspace sync (15 files) |
 | [2026-10-12](2026-10-12.md) | chore: workspace sync |
 | [2026-10-11](2026-10-11.md) | chore: upgrade template to 0.16.0 |
 | [2026-10-08](2026-10-08.md) | chore: land scaffold session memory records |
-| [2026-10-07](2026-10-07.md) | chore: initial scaffold (new-project) |
+| 2026-10-07 | chore: initial scaffold (new-project) |
 
 ## Meetings
 
