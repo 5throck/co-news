@@ -1,5 +1,5 @@
 variant=co-news
-version=0.19.2
+version=0.20.0
 platform=all
 country=KR
-upgraded=2026-10-17T03:45:45.875Z
+upgraded=2026-10-18T21:39:56.763Z
