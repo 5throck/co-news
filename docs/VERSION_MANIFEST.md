@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-10-26T17:32:34.782Z
+**Generated**: 2026-10-26T21:07:47.684Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -19,15 +19,15 @@
 
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
-| fact-checker | agents/fact-checker.md | medium | inherit | 2026-10-07 |
-| financial-analyst | agents/financial-analyst.md | medium | inherit | 2026-10-07 |
+| fact-checker | agents/fact-checker.md | medium | inherit | 2026-10-26 |
+| financial-analyst | agents/financial-analyst.md | medium | inherit | 2026-10-26 |
 | i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-10-07 |
-| legal-researcher | agents/legal-researcher.md | medium | inherit | 2026-10-07 |
+| legal-researcher | agents/legal-researcher.md | medium | inherit | 2026-10-26 |
 | pm | agents/pm.md | medium | inherit | 2026-10-07 |
 | README_ko | agents/README_ko.md | N/A | N/A | 2026-10-10 |
-| reporter | agents/reporter.md | medium | inherit | 2026-10-07 |
-| style-editor | agents/style-editor.md | medium | inherit | 2026-10-07 |
-| visual-editor | agents/visual-editor.md | medium | inherit | 2026-10-07 |
+| reporter | agents/reporter.md | medium | inherit | 2026-10-26 |
+| style-editor | agents/style-editor.md | medium | inherit | 2026-10-26 |
+| visual-editor | agents/visual-editor.md | medium | inherit | 2026-10-26 |
 
 ---
 
