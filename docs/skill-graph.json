@@ -9,8 +9,8 @@
       "name": "fact-checker",
       "scope": "root",
       "capability": "fact-checker",
-      "content_hash": "18cb0575cffde9c0",
-      "version": "1.0.0",
+      "content_hash": "df34e75dae560a37",
+      "version": "1.1.0",
       "mirrors": [
         "agents/fact-checker.md"
       ]
@@ -22,8 +22,8 @@
       "name": "financial-analyst",
       "scope": "root",
       "capability": "financial-analyst",
-      "content_hash": "f1daca2675ae057b",
-      "version": "1.0.0",
+      "content_hash": "58a947f625a85634",
+      "version": "1.1.0",
       "mirrors": [
         "agents/financial-analyst.md"
       ]
@@ -48,8 +48,8 @@
       "name": "legal-researcher",
       "scope": "root",
       "capability": "legal-researcher",
-      "content_hash": "7d8512da78502163",
-      "version": "1.0.0",
+      "content_hash": "db3946fdac14fbc2",
+      "version": "1.1.0",
       "mirrors": [
         "agents/legal-researcher.md"
       ]
@@ -74,8 +74,8 @@
       "name": "reporter",
       "scope": "root",
       "capability": "reporter",
-      "content_hash": "7b0d2d2c223c2125",
-      "version": "1.0.0",
+      "content_hash": "e19efed923dd34d7",
+      "version": "1.1.0",
       "mirrors": [
         "agents/reporter.md"
       ]
@@ -87,8 +87,8 @@
       "name": "style-editor",
       "scope": "root",
       "capability": "style-editor",
-      "content_hash": "eb8e15a8357bea5b",
-      "version": "1.0.0",
+      "content_hash": "df622ca42a0ae624",
+      "version": "1.1.0",
       "mirrors": [
         "agents/style-editor.md"
       ]
@@ -100,8 +100,8 @@
       "name": "visual-editor",
       "scope": "root",
       "capability": "visual-editor",
-      "content_hash": "083f52928d79d307",
-      "version": "1.0.0",
+      "content_hash": "c68ed2841399d462",
+      "version": "1.1.0",
       "mirrors": [
         "agents/visual-editor.md"
       ]
@@ -226,8 +226,8 @@
       "name": "agent-lifecycle-manager",
       "scope": "root",
       "capability": "agent-lifecycle-manager",
-      "content_hash": "1e8ba74cd44e455e",
-      "version": "1.3.0",
+      "content_hash": "230ce8c036a46601",
+      "version": "1.3.1",
       "mirrors": [
         "skills/agent-lifecycle-manager/SKILL.md",
         ".claude/skills/agent-lifecycle-manager/SKILL.md",
@@ -946,8 +946,8 @@
       "name": "team-builder",
       "scope": "root",
       "capability": "team-builder",
-      "content_hash": "b2d442108c2f0c78",
-      "version": "1.1.0",
+      "content_hash": "c375e7fd2ba21e93",
+      "version": "1.2.0",
       "mirrors": [
         "skills/team-builder/SKILL.md",
         ".claude/skills/team-builder/SKILL.md",
