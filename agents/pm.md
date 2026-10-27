@@ -5,18 +5,13 @@ description: >-
   hiring/firing and approves agent skill requests. Use when: "Managing
   workflow", "Coordinating multi-phase tasks", "PM orchestration needed"
 version: 1.1.0
-last_updated: '2026-08-24'
+last_updated: 2026-10-27
 status: active
 owner: architect
 capabilities:
   - communication
   - task-management
-tier:
-  claude: medium
-  gemini: medium
-  antigravity: medium
-  gemini-cli: medium
-  codex: medium
+tier: medium
 model: inherit
 tier_semantics: floor
 session_hosted: true

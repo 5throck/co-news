@@ -1,6 +1,778 @@
 {
-  "timestamp": "2026-10-26T21:07:45.504Z",
+  "schemaVersion": 2,
+  "timestamp": "2026-10-27T19:00:16.227Z",
+  "project": "co-news",
+  "templateVersion": "0.22.0",
+  "templateSha": "bde1e79e24b3d697cdb8e3ed158115bf86f549da",
+  "baseSha": "8c61df3835ee12066d1b6f544867c43c75be12ae",
   "files": [
-    "template-version.txt"
+    "CLAUDE.md",
+    "agents/i18n-specialist.md",
+    "agents/pm.md",
+    "docs/design-foundation.md",
+    "docs/governance/agents/workflows.md",
+    "scripts/SCRIPTS.md",
+    "scripts/audit.ts",
+    "scripts/compile-tokens.ts",
+    "scripts/design-lint.ts",
+    "scripts/dev-sync.ts",
+    "scripts/helpers/upgrade-versions.ts",
+    "scripts/hooks/pre-commit.ts",
+    "scripts/lib/platform-skeleton-merge.ts",
+    "scripts/lib/upgrade-policy.ts",
+    "scripts/validate-agents.ts",
+    "scripts/validate-md-language.ts",
+    "scripts/validate-model-registry.ts",
+    "scripts/validate-skills.ts",
+    "scripts/validate-templates.ts",
+    "scripts/verify-readme-sync.ts",
+    "template-version.txt",
+    "scripts/helpers/design-lint-roots.ts",
+    "scripts/helpers/pre-commit-script-gate.ts",
+    "scripts/helpers/theme-token-policy.ts"
+  ],
+  "baselines": {
+    ".githooks/commit-msg": {
+      "hash": "cd819a49144f4f94ce66ba590dc07d1508dc70238b97d0eeeea047acc3ba950c",
+      "templateVersion": "0.22.0"
+    },
+    ".githooks/post-checkout": {
+      "hash": "53c0cb9125f5d772e128f49cd4d8f21a4ea196d1ec5af6557ff49a3a5484db96",
+      "templateVersion": "0.22.0"
+    },
+    ".githooks/pre-commit": {
+      "hash": "737e7f7e55f1c3498308aa7f8c88313e21d6a4b7c54f64e6d82b54a96c7490a0",
+      "templateVersion": "0.22.0"
+    },
+    ".githooks/pre-push": {
+      "hash": "1d30c52e9bc760e38fbb699c60f8aa1daed7f456a540356c7112a4932098cb95",
+      "templateVersion": "0.22.0"
+    },
+    ".githooks/pre-rebase": {
+      "hash": "a21b3982b59015250a23e3095b646d82faf1cd53b8250078948769cf626a8906",
+      "templateVersion": "0.22.0"
+    },
+    ".gitignore": {
+      "hash": "ea18069fbdc98b06d24102e198b321cf78082aac03eab7aad5bf814df87f148b",
+      "templateVersion": "0.22.0"
+    },
+    "AGENTS.md": {
+      "hash": "604976729bafcf0a9e3cf800a446874a8bd3c3f46d88ee033e3157a0042e808a",
+      "templateVersion": "0.22.0"
+    },
+    "CLAUDE.md": {
+      "hash": "2bfaeb40a2189b885c64c0fabc86e892e7f55892c1a8c51eefa179517d455cb0",
+      "templateVersion": "0.22.0"
+    },
+    "CODEX.md": {
+      "hash": "9e1f5cf342218916f0212e35797aa349badf663b2c3b489f97b0a81b5d6c2a34",
+      "templateVersion": "0.22.0"
+    },
+    "GEMINI.md": {
+      "hash": "b1c61c94c02d3ebb99821a61b960320917795b998356ad549fb687a472f3487a",
+      "templateVersion": "0.22.0"
+    },
+    "HERMES.md": {
+      "hash": "7c3e33938accb3b4e4cc0fded093b845827b6fe3aac568dc1d31b69d7370f846",
+      "templateVersion": "0.22.0"
+    },
+    "agents/i18n-specialist.md": {
+      "hash": "5f06f176497b71af7cd3101a57d427b36e2a07cbcfecd461da7b18b22e76a243",
+      "templateVersion": "0.22.0"
+    },
+    "agents/pm.md": {
+      "hash": "fd865b530e21349cb9ffe712aacbf0e72005be065de08eed9af89455edc04ed4",
+      "templateVersion": "0.22.0"
+    },
+    "docs/co-news.context.md": {
+      "hash": "46bd9ef4816820d5309c5eba1f219639087613aa98530bd3d9540863aabddcb5",
+      "templateVersion": "0.22.0"
+    },
+    "docs/design-foundation.md": {
+      "hash": "c38750a09393225fa5cb3c144fc47713d3e5f98c574126d2b7dc02661c15f4a4",
+      "templateVersion": "0.22.0"
+    },
+    "docs/governance/agents/workflows.md": {
+      "hash": "00b2137ca57a2e7afd0a9537fa25287b565530a2b8730fc18bc5a977415b14c3",
+      "templateVersion": "0.22.0"
+    },
+    "docs/phase-definitions.md": {
+      "hash": "5fc924c83e3b627342d7e8f73d76f8531a19425c7671fd54fa189db65301555f",
+      "templateVersion": "0.22.0"
+    },
+    "docs/security.md": {
+      "hash": "6424d80604638ae56523d66a6a3447b3bb14ec249afb20d2fe70f75bca30f87d",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/audit.ts": {
+      "hash": "eb2433ba5164f19c9217ecb22cbb31e102156fb6a230ea3f8c8b43cfeaf02ccb",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/compile-tokens.ts": {
+      "hash": "ed08b09a92ff8044ccb4503c79219d3090cd7cbc35d60845fcb812875f257057",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/design-lint.ts": {
+      "hash": "09b55f2089c93a21d7152594ac40314e6ed1faa755bfa2e242bf1ec3f4376800",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/dev-sync.ts": {
+      "hash": "c462de64594e5154202116806d7bb0b8ac389e8d758e92b2e9d692164970d3be",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/helpers/design-lint-roots.ts": {
+      "hash": "b6c0634a0826dbf31be88914246771a0e71881488e03c70a73d0c4633e6e6309",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/helpers/pre-commit-script-gate.ts": {
+      "hash": "fdaacb7748ad8e0b87ef941029a35ace76a874d573e6fe6ce6e3a4032442a803",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/helpers/theme-token-policy.ts": {
+      "hash": "f37942ee6b97c6e8b8871faf676c91fd684c567a3c2ba44c3cf584fc672579d6",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/helpers/upgrade-versions.ts": {
+      "hash": "d31a19ab2ef93917661bbd0e550b2b9e64b7c80c13b0ec78e6e729a23191a5e9",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/hooks/pre-commit.ts": {
+      "hash": "4e21283f8c70e82eecb758e18a741106a11622bb267571c952347e1289528876",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/lib/platform-skeleton-merge.ts": {
+      "hash": "b4cc6399b5bdc08a98c7e3c298eb64915075333bff60cbf3497e0f1033690c0f",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/lib/upgrade-policy.ts": {
+      "hash": "b3924b25e36de9e9726ff629eb7c9da642cdd0b8c4357c08069592c470bb7115",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/validate-agents.ts": {
+      "hash": "4d63bcb6d4038fbe7383e5eb1c31113ea8525be790e436f913a1fe91d8254def",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/validate-md-language.ts": {
+      "hash": "c054a9c36571396d4393f3a8a26777458e20c6a91e04b755deb6aebad6f483cb",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/validate-model-registry.ts": {
+      "hash": "9bc2d53701593ce8f3c97aae6593361bcef8f35d9aabaabdf6ba015c1f10d50e",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/validate-skills.ts": {
+      "hash": "b95757acd08d015c1f776c44f739347eac8e9459da3f4e19d69c50a888f6b88e",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/validate-templates.ts": {
+      "hash": "e20fab8f82eb158a0b04f055d8beee6b4ccd44f5994f23e210f889165e2e0f04",
+      "templateVersion": "0.22.0"
+    },
+    "scripts/verify-readme-sync.ts": {
+      "hash": "e13115800a29891e598a24e053801e41d8539a0f023199be3ece6cb383e01ab6",
+      "templateVersion": "0.22.0"
+    }
+  },
+  "decisions": [
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "MERGE",
+      "detail": "managed-zone merge delivered (non-destructive union/insert)",
+      "severity": "INFO"
+    },
+    {
+      "path": "GEMINI.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "MERGE",
+      "detail": "managed-zone merge delivered (non-destructive union/insert)",
+      "severity": "INFO"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "MERGE",
+      "detail": "managed-zone merge delivered (non-destructive union/insert)",
+      "severity": "INFO"
+    },
+    {
+      "path": "HERMES.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "MERGE",
+      "detail": "managed-zone merge delivered (non-destructive union/insert)",
+      "severity": "INFO"
+    },
+    {
+      "path": ".gitignore",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "MERGE",
+      "detail": "managed-zone merge delivered (non-destructive union/insert)",
+      "severity": "INFO"
+    },
+    {
+      "path": "agents/pm.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "MERGE",
+      "detail": "managed-zone merge delivered (non-destructive union/insert)",
+      "severity": "INFO"
+    },
+    {
+      "path": "agents/pm.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "ADOPT",
+      "detail": "tier frontmatter normalized to template scalar 'medium' (ADR-0102, T-20261027-005 delivery)",
+      "severity": "INFO"
+    },
+    {
+      "path": "AGENTS.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "DOCS_MERGE",
+      "verdict": "MERGE",
+      "detail": "managed-zone merge delivered (non-destructive union/insert)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/co-news.context.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "DOCS_MERGE",
+      "verdict": "MERGE",
+      "detail": "managed-zone merge delivered (non-destructive union/insert)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/phase-definitions.md",
+      "policy": "OVERWRITE",
+      "pass": "DOCS_OVERWRITE",
+      "verdict": "ADOPT",
+      "detail": "project copy already matches the template (in sync)",
+      "severity": "INFO"
+    },
+    {
+      "path": "README.md",
+      "policy": "PRESERVE",
+      "pass": "PRESERVE",
+      "verdict": "SKIP",
+      "detail": "preserve-listed — never modified by the upgrade",
+      "severity": "INFO"
+    },
+    {
+      "path": "README_ko.md",
+      "policy": "PRESERVE",
+      "pass": "PRESERVE",
+      "verdict": "SKIP",
+      "detail": "preserve-listed — never modified by the upgrade",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/audit.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "2.55.0 → 2.56.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/compile-tokens.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.2.0 → 1.3.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/design-lint.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "2.2.0 → 2.3.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/dev-sync.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.31.0 → 1.32.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/helpers/design-lint-roots.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "NEW",
+      "detail": "delivered (none) → 1.0.0",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/helpers/pre-commit-script-gate.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "NEW",
+      "detail": "delivered (none) → 1.1.0",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/helpers/theme-token-policy.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "NEW",
+      "detail": "delivered (none) → 1.0.0",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/helpers/upgrade-versions.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.0.2 → 1.1.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/hooks/pre-commit.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.9.0 → 1.11.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/lib/platform-skeleton-merge.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.0.0 → 1.1.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/lib/upgrade-policy.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.22.0 → 1.25.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/validate-agents.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.4.0 → 1.4.1 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/validate-md-language.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.15.0 → 1.16.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/validate-model-registry.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "2.0.0 → 2.1.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/validate-skills.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.5.1 → 1.5.2 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/validate-templates.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.60.0 → 1.62.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/verify-readme-sync.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.4.1 → 1.5.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "agents/pm.md",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: agents/",
+      "verdict": "STUB_SKIP",
+      "detail": "template extends-stub never delivers through this pass — resolved at scaffold (MERGE pass owns the body)",
+      "severity": "INFO"
+    },
+    {
+      "path": "agents/i18n-specialist.md",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: agents/",
+      "verdict": "ADOPT",
+      "detail": "1.0.0 → 1.3.0 — version-gated delivery over the delivered baseline (lifecycle block preserved)",
+      "severity": "INFO"
+    },
+    {
+      "path": "skills/script-lifecycle-manager/SKILL.md",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "DRIFT_PRESERVE",
+      "detail": "same-version content drift — project copy PRESERVED (ADR-0085 D3)",
+      "severity": "WARN"
+    },
+    {
+      "path": "skills/explain-me/.DS_Store",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "DRIFT_PRESERVE",
+      "detail": "same-version content drift — project copy PRESERVED (ADR-0085 D3)",
+      "severity": "WARN"
+    },
+    {
+      "path": "skills/explain-me/references/PLATFORM_HARNESS.md",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "DRIFT_PRESERVE",
+      "detail": "same-version content drift — project copy PRESERVED (ADR-0085 D3)",
+      "severity": "WARN"
+    },
+    {
+      "path": "skills/handbook/references/AUTHORING_GUIDELINES.md",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "DRIFT_PRESERVE",
+      "detail": "same-version content drift — project copy PRESERVED (ADR-0085 D3)",
+      "severity": "WARN"
+    },
+    {
+      "path": "skills/sync/SKILL.md",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "DRIFT_PRESERVE",
+      "detail": "same-version content drift — project copy PRESERVED (ADR-0085 D3)",
+      "severity": "WARN"
+    },
+    {
+      "path": "skills/evidence-ledger/SKILL.md",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "DRIFT_PRESERVE",
+      "detail": "same-version content drift — project copy PRESERVED (ADR-0085 D3)",
+      "severity": "WARN"
+    },
+    {
+      "path": "skills/source-verification-ledger/",
+      "policy": "PRESERVE",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "SKIP",
+      "detail": "project-only skill — no template counterpart, preserved",
+      "severity": "INFO"
+    },
+    {
+      "path": "skills/financial-narrative-brief/",
+      "policy": "PRESERVE",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "SKIP",
+      "detail": "project-only skill — no template counterpart, preserved",
+      "severity": "INFO"
+    },
+    {
+      "path": "skills/financial-journalism-style/",
+      "policy": "PRESERVE",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "SKIP",
+      "detail": "project-only skill — no template counterpart, preserved",
+      "severity": "INFO"
+    },
+    {
+      "path": "skills/ai-tell-reduction/",
+      "policy": "PRESERVE",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "SKIP",
+      "detail": "project-only skill — no template counterpart, preserved",
+      "severity": "INFO"
+    },
+    {
+      "path": "skills/financial-infographic-svg/",
+      "policy": "PRESERVE",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "SKIP",
+      "detail": "project-only skill — no template counterpart, preserved",
+      "severity": "INFO"
+    },
+    {
+      "path": "skills/style-lint-checklist/",
+      "policy": "PRESERVE",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "SKIP",
+      "detail": "project-only skill — no template counterpart, preserved",
+      "severity": "INFO"
+    },
+    {
+      "path": "LICENSE",
+      "policy": "ADD_IF_MISSING",
+      "pass": "GOVERNANCE FILES",
+      "verdict": "SEED_SKIP",
+      "detail": "project copy exists — add-if-missing seed withheld (licenses are intentionally forkable)",
+      "severity": "INFO"
+    },
+    {
+      "path": "SECURITY.md",
+      "policy": "ADD_IF_MISSING",
+      "pass": "GOVERNANCE FILES",
+      "verdict": "SEED_SKIP",
+      "detail": "project copy exists — add-if-missing seed withheld (licenses are intentionally forkable)",
+      "severity": "INFO"
+    },
+    {
+      "path": "procedures/topic-discovery/",
+      "policy": "ADD_IF_MISSING",
+      "pass": "PROCEDURES",
+      "verdict": "SEED_SKIP",
+      "detail": "project-owned procedure entry exists — add-if-missing seed withheld (project-local workflow edits are intentional)",
+      "severity": "INFO"
+    },
+    {
+      "path": "procedures/pre-publication-review/",
+      "policy": "ADD_IF_MISSING",
+      "pass": "PROCEDURES",
+      "verdict": "SEED_SKIP",
+      "detail": "project-owned procedure entry exists — add-if-missing seed withheld (project-local workflow edits are intentional)",
+      "severity": "INFO"
+    },
+    {
+      "path": "procedures/editorial-finalization/",
+      "policy": "ADD_IF_MISSING",
+      "pass": "PROCEDURES",
+      "verdict": "SEED_SKIP",
+      "detail": "project-owned procedure entry exists — add-if-missing seed withheld (project-local workflow edits are intentional)",
+      "severity": "INFO"
+    },
+    {
+      "path": "procedures/fact-checked-article/",
+      "policy": "ADD_IF_MISSING",
+      "pass": "PROCEDURES",
+      "verdict": "SEED_SKIP",
+      "detail": "project-owned procedure entry exists — add-if-missing seed withheld (project-local workflow edits are intentional)",
+      "severity": "INFO"
+    },
+    {
+      "path": "procedures/visual-news-production/",
+      "policy": "ADD_IF_MISSING",
+      "pass": "PROCEDURES",
+      "verdict": "SEED_SKIP",
+      "detail": "project-owned procedure entry exists — add-if-missing seed withheld (project-local workflow edits are intentional)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/agents/visual-editor.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/agents/legal-researcher.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/agents/pm.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/agents/fact-checker.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/agents/style-editor.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/agents/reporter.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/agents/financial-analyst.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/agents/i18n-specialist.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/specs/registry.json",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/skills/i18n-formatting.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/skills/i18n-audit.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/skills/i18n-locale-config.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/skills/handbook.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/skills/i18n-layout.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/skills/decision-record.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/lifecycle/skills/evidence-ledger.md",
+      "policy": "WORKSPACE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/governance/agents/workflows.md",
+      "policy": "SYNC",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "ADOPT",
+      "detail": "(content changed) — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/design-foundation.md",
+      "policy": "SYNC",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "ADOPT",
+      "detail": "(content changed) — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": ".codex/hooks.json",
+      "policy": "ADD_IF_MISSING",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project copy exists — add-if-missing seed withheld (project-owned config)",
+      "severity": "INFO"
+    },
+    {
+      "path": ".codex/config.toml",
+      "policy": "ADD_IF_MISSING",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "SEED_SKIP",
+      "detail": "project copy exists — add-if-missing seed withheld (project-owned config)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/security.md",
+      "policy": "OVERWRITE",
+      "pass": "DOCS_OVERWRITE",
+      "verdict": "ADOPT",
+      "detail": "template copy delivered over the delivered baseline (version-gated)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/phase-definitions.md",
+      "policy": "PRESERVE",
+      "pass": "OVERWRITE",
+      "verdict": "SKIP",
+      "detail": "preserve-listed — never modified by the upgrade",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/context.md",
+      "policy": "PRESERVE",
+      "pass": "OVERWRITE",
+      "verdict": "SKIP",
+      "detail": "preserve-listed — never modified by the upgrade",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/README.md",
+      "policy": "PRESERVE",
+      "pass": "OVERWRITE",
+      "verdict": "SKIP",
+      "detail": "preserve-listed — never modified by the upgrade",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/README_ko.md",
+      "policy": "PRESERVE",
+      "pass": "OVERWRITE",
+      "verdict": "SKIP",
+      "detail": "preserve-listed — never modified by the upgrade",
+      "severity": "INFO"
+    }
   ]
 }
