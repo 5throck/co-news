@@ -9,6 +9,7 @@ All notable changes to this project will be documented in this file.
 - **[2026-10-07]**: skills: k-dart 2.0.0 → 2.1.0 — corp_code fallback chain with company.json cross-validation, financial account normalization + summation integrity checks, CFS→BFS fallback, disclosure search presets, shareholder signal, source-document text extraction, shared fetch gate (concurrency/backoff/daily budget)
 
 ## [Unreleased]
+- **[2026-10-28]**: chore(upgrade): **retire the L0-only governance doc mirror + template delivery wave (DEC-20261028-05 phase 2).** Deleted `docs/governance/agents/pm-gateway-workflow.md` (workspace-root operational reference, retired from L1 delivery by root PR #1696; pointer links retargeted to `agents/pm.md` anchors). Same wave: `execution-plan-templates.md` fork header refresh, HERMES.md pointer retarget, i18n-specialist stub delivery, workspace-schema rootAllowlist cleanup, engine script updates, template-version bump, regenerated derived artifacts.
 
 ### Added
 - **[2026-10-07]**: `k-kosis` skill (Korean Statistical Information Service / KOSIS OpenAPI) — promoted from `co-pitch/skills/k-kosis`, registered in `skills/SKILLS.md` (scope: common, l2_propagate).
