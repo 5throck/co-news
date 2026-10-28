@@ -1,92 +1,140 @@
 {
   "schemaVersion": 2,
-  "timestamp": "2026-10-27T19:00:16.227Z",
+  "timestamp": "2026-10-28T12:17:18.582Z",
   "project": "co-news",
-  "templateVersion": "0.22.0",
-  "templateSha": "bde1e79e24b3d697cdb8e3ed158115bf86f549da",
-  "baseSha": "8c61df3835ee12066d1b6f544867c43c75be12ae",
+  "templateVersion": "0.22.1",
+  "templateSha": "dd8ccc72c8f7092bd6ed79df932f515cdc18f983",
+  "baseSha": "abeb745699ee1caef0b0c7ae0a7572bf3afe7601",
   "files": [
-    "CLAUDE.md",
+    "HERMES.md",
     "agents/i18n-specialist.md",
-    "agents/pm.md",
-    "docs/design-foundation.md",
-    "docs/governance/agents/workflows.md",
+    "docs/governance/agents/execution-plan-templates.md",
+    "docs/workspace-schema.json",
     "scripts/SCRIPTS.md",
-    "scripts/audit.ts",
-    "scripts/compile-tokens.ts",
-    "scripts/design-lint.ts",
     "scripts/dev-sync.ts",
-    "scripts/helpers/upgrade-versions.ts",
-    "scripts/hooks/pre-commit.ts",
+    "scripts/generate-version-manifest.ts",
+    "scripts/helpers/commit-message.ts",
+    "scripts/helpers/scaffold-markers.ts",
+    "scripts/lib/managed-block-merge.ts",
     "scripts/lib/platform-skeleton-merge.ts",
     "scripts/lib/upgrade-policy.ts",
-    "scripts/validate-agents.ts",
+    "scripts/test-runner.ts",
     "scripts/validate-md-language.ts",
-    "scripts/validate-model-registry.ts",
-    "scripts/validate-skills.ts",
     "scripts/validate-templates.ts",
-    "scripts/verify-readme-sync.ts",
-    "template-version.txt",
-    "scripts/helpers/design-lint-roots.ts",
-    "scripts/helpers/pre-commit-script-gate.ts",
-    "scripts/helpers/theme-token-policy.ts"
+    "template-version.txt"
   ],
   "baselines": {
     ".githooks/commit-msg": {
       "hash": "cd819a49144f4f94ce66ba590dc07d1508dc70238b97d0eeeea047acc3ba950c",
-      "templateVersion": "0.22.0"
+      "templateVersion": "0.22.1"
     },
     ".githooks/post-checkout": {
       "hash": "53c0cb9125f5d772e128f49cd4d8f21a4ea196d1ec5af6557ff49a3a5484db96",
-      "templateVersion": "0.22.0"
+      "templateVersion": "0.22.1"
     },
     ".githooks/pre-commit": {
       "hash": "737e7f7e55f1c3498308aa7f8c88313e21d6a4b7c54f64e6d82b54a96c7490a0",
-      "templateVersion": "0.22.0"
+      "templateVersion": "0.22.1"
     },
     ".githooks/pre-push": {
       "hash": "1d30c52e9bc760e38fbb699c60f8aa1daed7f456a540356c7112a4932098cb95",
-      "templateVersion": "0.22.0"
+      "templateVersion": "0.22.1"
     },
     ".githooks/pre-rebase": {
       "hash": "a21b3982b59015250a23e3095b646d82faf1cd53b8250078948769cf626a8906",
-      "templateVersion": "0.22.0"
+      "templateVersion": "0.22.1"
     },
     ".gitignore": {
       "hash": "ea18069fbdc98b06d24102e198b321cf78082aac03eab7aad5bf814df87f148b",
-      "templateVersion": "0.22.0"
+      "templateVersion": "0.22.1"
     },
     "AGENTS.md": {
       "hash": "604976729bafcf0a9e3cf800a446874a8bd3c3f46d88ee033e3157a0042e808a",
-      "templateVersion": "0.22.0"
+      "templateVersion": "0.22.1"
     },
     "CLAUDE.md": {
-      "hash": "2bfaeb40a2189b885c64c0fabc86e892e7f55892c1a8c51eefa179517d455cb0",
-      "templateVersion": "0.22.0"
+      "hash": "2c72c1e4f523b27a6558e80aace78a44df2c7e8b597bef7cfd91103fae7874cd",
+      "templateVersion": "0.22.1"
     },
     "CODEX.md": {
       "hash": "9e1f5cf342218916f0212e35797aa349badf663b2c3b489f97b0a81b5d6c2a34",
-      "templateVersion": "0.22.0"
+      "templateVersion": "0.22.1"
     },
     "GEMINI.md": {
       "hash": "b1c61c94c02d3ebb99821a61b960320917795b998356ad549fb687a472f3487a",
-      "templateVersion": "0.22.0"
+      "templateVersion": "0.22.1"
     },
     "HERMES.md": {
-      "hash": "7c3e33938accb3b4e4cc0fded093b845827b6fe3aac568dc1d31b69d7370f846",
-      "templateVersion": "0.22.0"
+      "hash": "83903828d842ebbc9a987a24df09711318f372025093403234c24c20d9a88ca7",
+      "templateVersion": "0.22.1"
     },
     "agents/i18n-specialist.md": {
-      "hash": "5f06f176497b71af7cd3101a57d427b36e2a07cbcfecd461da7b18b22e76a243",
-      "templateVersion": "0.22.0"
+      "hash": "47c6d218827831c69adce5f494db2f4bd519cc9ea6eb8dda96bba35cf7293b50",
+      "templateVersion": "0.22.1"
     },
     "agents/pm.md": {
       "hash": "fd865b530e21349cb9ffe712aacbf0e72005be065de08eed9af89455edc04ed4",
-      "templateVersion": "0.22.0"
+      "templateVersion": "0.22.1"
     },
     "docs/co-news.context.md": {
       "hash": "46bd9ef4816820d5309c5eba1f219639087613aa98530bd3d9540863aabddcb5",
-      "templateVersion": "0.22.0"
+      "templateVersion": "0.22.1"
+    },
+    "docs/governance/agents/execution-plan-templates.md": {
+      "hash": "02a5277ebada17699781c0ef4004a877831f1de1697d369005ecdc8bbe079c84",
+      "templateVersion": "0.22.1"
+    },
+    "docs/phase-definitions.md": {
+      "hash": "5fc924c83e3b627342d7e8f73d76f8531a19425c7671fd54fa189db65301555f",
+      "templateVersion": "0.22.1"
+    },
+    "docs/security.md": {
+      "hash": "6424d80604638ae56523d66a6a3447b3bb14ec249afb20d2fe70f75bca30f87d",
+      "templateVersion": "0.22.1"
+    },
+    "docs/workspace-schema.json": {
+      "hash": "8735b1065b91b9cbe38ace30be190eb9c8b4ddadf82ea9995b80a3dfe6f80992",
+      "templateVersion": "0.22.1"
+    },
+    "scripts/dev-sync.ts": {
+      "hash": "360e89fd25e2613f010eef68a612e970f780f5d5bd4a560c0268fbcf9d2961d0",
+      "templateVersion": "0.22.1"
+    },
+    "scripts/generate-version-manifest.ts": {
+      "hash": "97e93f598eb50a51991bb862005bd55688ae58acc77b40a278b8cd612c277b42",
+      "templateVersion": "0.22.1"
+    },
+    "scripts/helpers/commit-message.ts": {
+      "hash": "9afb42c476535f74a2ee6fa802c61c554d1ebd4d3968a05265f5ffa8b97fee42",
+      "templateVersion": "0.22.1"
+    },
+    "scripts/helpers/scaffold-markers.ts": {
+      "hash": "0eb65f02a8cf751f9bced64e828595099b0c969616622c701be5a5fa38c8df55",
+      "templateVersion": "0.22.1"
+    },
+    "scripts/lib/managed-block-merge.ts": {
+      "hash": "c9228d105918b2188170478fa821198c5dbddfaa11a36025e1c5b79adf38c0ba",
+      "templateVersion": "0.22.1"
+    },
+    "scripts/lib/platform-skeleton-merge.ts": {
+      "hash": "09cf74ab4f1aed0bebb68294957c0c50afd326e1e4539abee586e5fdba00f45d",
+      "templateVersion": "0.22.1"
+    },
+    "scripts/lib/upgrade-policy.ts": {
+      "hash": "782bf764319016676db5696e7a8c3f6977184dc234e4404ddabe8a6539767a1d",
+      "templateVersion": "0.22.1"
+    },
+    "scripts/test-runner.ts": {
+      "hash": "ded4357c54ec609ecfb745434c4832054dfea537a722ade828c5bb86ccb0a46b",
+      "templateVersion": "0.22.1"
+    },
+    "scripts/validate-md-language.ts": {
+      "hash": "379410cb3906e009d4e3722c9beedd036749a904da5a84a59137aa433b93a859",
+      "templateVersion": "0.22.1"
+    },
+    "scripts/validate-templates.ts": {
+      "hash": "46bdfa7f7b77e2a41ba85f2a4e2576a2145ce94f55b81811fbb86df7bb9057d3",
+      "templateVersion": "0.22.1"
     },
     "docs/design-foundation.md": {
       "hash": "c38750a09393225fa5cb3c144fc47713d3e5f98c574126d2b7dc02661c15f4a4",
@@ -94,14 +142,6 @@
     },
     "docs/governance/agents/workflows.md": {
       "hash": "00b2137ca57a2e7afd0a9537fa25287b565530a2b8730fc18bc5a977415b14c3",
-      "templateVersion": "0.22.0"
-    },
-    "docs/phase-definitions.md": {
-      "hash": "5fc924c83e3b627342d7e8f73d76f8531a19425c7671fd54fa189db65301555f",
-      "templateVersion": "0.22.0"
-    },
-    "docs/security.md": {
-      "hash": "6424d80604638ae56523d66a6a3447b3bb14ec249afb20d2fe70f75bca30f87d",
       "templateVersion": "0.22.0"
     },
     "scripts/audit.ts": {
@@ -114,10 +154,6 @@
     },
     "scripts/design-lint.ts": {
       "hash": "09b55f2089c93a21d7152594ac40314e6ed1faa755bfa2e242bf1ec3f4376800",
-      "templateVersion": "0.22.0"
-    },
-    "scripts/dev-sync.ts": {
-      "hash": "c462de64594e5154202116806d7bb0b8ac389e8d758e92b2e9d692164970d3be",
       "templateVersion": "0.22.0"
     },
     "scripts/helpers/design-lint-roots.ts": {
@@ -140,20 +176,8 @@
       "hash": "4e21283f8c70e82eecb758e18a741106a11622bb267571c952347e1289528876",
       "templateVersion": "0.22.0"
     },
-    "scripts/lib/platform-skeleton-merge.ts": {
-      "hash": "b4cc6399b5bdc08a98c7e3c298eb64915075333bff60cbf3497e0f1033690c0f",
-      "templateVersion": "0.22.0"
-    },
-    "scripts/lib/upgrade-policy.ts": {
-      "hash": "b3924b25e36de9e9726ff629eb7c9da642cdd0b8c4357c08069592c470bb7115",
-      "templateVersion": "0.22.0"
-    },
     "scripts/validate-agents.ts": {
       "hash": "4d63bcb6d4038fbe7383e5eb1c31113ea8525be790e436f913a1fe91d8254def",
-      "templateVersion": "0.22.0"
-    },
-    "scripts/validate-md-language.ts": {
-      "hash": "c054a9c36571396d4393f3a8a26777458e20c6a91e04b755deb6aebad6f483cb",
       "templateVersion": "0.22.0"
     },
     "scripts/validate-model-registry.ts": {
@@ -162,10 +186,6 @@
     },
     "scripts/validate-skills.ts": {
       "hash": "b95757acd08d015c1f776c44f739347eac8e9459da3f4e19d69c50a888f6b88e",
-      "templateVersion": "0.22.0"
-    },
-    "scripts/validate-templates.ts": {
-      "hash": "e20fab8f82eb158a0b04f055d8beee6b4ccd44f5994f23e210f889165e2e0f04",
       "templateVersion": "0.22.0"
     },
     "scripts/verify-readme-sync.ts": {
@@ -178,6 +198,174 @@
       "path": "CLAUDE.md",
       "policy": "MERGE_MANAGED",
       "pass": "MERGE",
+      "verdict": "REGION_IN_SYNC",
+      "detail": "141 of 165 out-of-zone lines byte-equal — in-sync regions carry no write channel; 20 divergent block(s) below",
+      "severity": "INFO"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '# CLAUDE.md' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '# CLAUDE.md' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '# CLAUDE.md' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '# CLAUDE.md' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '### 1. Automated Hooks (`.claude/settings.json`)' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '### 1. Automated Hooks (`.claude/settings.json`)' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '### 1. Automated Hooks (`.claude/settings.json`)' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '### 1. Automated Hooks (`.claude/settings.json`)' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '### 1. Automated Hooks (`.claude/settings.json`)' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (3 line(s)) absent from the project copy after '### 1. Automated Hooks (`.claude/settings.json`)' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '### 1. Automated Hooks (`.claude/settings.json`)' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '### 1. Automated Hooks (`.claude/settings.json`)' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '### 1. Automated Hooks (`.claude/settings.json`)' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '### 1. Automated Hooks (`.claude/settings.json`)' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '### Pre-Edit Quality Gate (All Platforms)' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '### Pre-Edit Quality Gate (All Platforms)' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (5 line(s)) after '### 2. Native Slash Commands' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (6 line(s)) after '### 2. Native Slash Commands' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (4 line(s)) after '### 2. Native Slash Commands' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '### 2. Native Slash Commands' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
       "verdict": "MERGE",
       "detail": "managed-zone merge delivered (non-destructive union/insert)",
       "severity": "INFO"
@@ -186,9 +374,161 @@
       "path": "GEMINI.md",
       "policy": "MERGE_MANAGED",
       "pass": "MERGE",
+      "verdict": "REGION_IN_SYNC",
+      "detail": "214 of 217 out-of-zone lines byte-equal — in-sync regions carry no write channel; 8 divergent block(s) below",
+      "severity": "INFO"
+    },
+    {
+      "path": "GEMINI.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '# GEMINI.md' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "GEMINI.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '# GEMINI.md' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "GEMINI.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '# GEMINI.md' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "GEMINI.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '# GEMINI.md' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "GEMINI.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (8 line(s)) absent from the project copy after '## Role Declaration' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "GEMINI.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '#### Invoke Subagent (`invoke_subagent`)' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "GEMINI.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '#### teammateMode (Claude Code Agent Teams execution mode)' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "GEMINI.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '#### teammateMode (Claude Code Agent Teams execution mode)' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "GEMINI.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
       "verdict": "MERGE",
       "detail": "managed-zone merge delivered (non-destructive union/insert)",
       "severity": "INFO"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "REGION_IN_SYNC",
+      "detail": "89 of 99 out-of-zone lines byte-equal — in-sync regions carry no write channel; 9 divergent block(s) below",
+      "severity": "INFO"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '# CODEX.md' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '# CODEX.md' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '## Role Declaration' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '## Role Declaration' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (5 line(s)) after '### 1. Enforcement & Hook Status' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (2 line(s)) after '### 1. Enforcement & Hook Status' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (13 line(s)) absent from the project copy after '### 1. Enforcement & Hook Status' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '### 2. Pre-Edit Quality Gate (All Platforms)' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '### 3. Slash Commands & Custom Prompts' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
     },
     {
       "path": "CODEX.md",
@@ -223,12 +563,28 @@
       "severity": "INFO"
     },
     {
-      "path": "agents/pm.md",
+      "path": "AGENTS.md",
       "policy": "MERGE_MANAGED",
-      "pass": "MERGE",
-      "verdict": "ADOPT",
-      "detail": "tier frontmatter normalized to template scalar 'medium' (ADR-0102, T-20261027-005 delivery)",
+      "pass": "DOCS_MERGE",
+      "verdict": "REGION_IN_SYNC",
+      "detail": "124 of 125 out-of-zone lines byte-equal — in-sync regions carry no write channel; 2 divergent block(s) below",
       "severity": "INFO"
+    },
+    {
+      "path": "AGENTS.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "DOCS_MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '## §3: PM Gateway Workflow' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "AGENTS.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "DOCS_MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '### §3.6 3-Tier Strategy' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
     },
     {
       "path": "AGENTS.md",
@@ -252,6 +608,10 @@
       "pass": "DOCS_OVERWRITE",
       "verdict": "ADOPT",
       "detail": "project copy already matches the template (in sync)",
+      "baseline": {
+        "hash": "5fc924c83e3b627342d7e8f73d76f8531a19425c7671fd54fa189db65301555f",
+        "templateVersion": "0.22.0"
+      },
       "severity": "INFO"
     },
     {
@@ -271,75 +631,47 @@
       "severity": "INFO"
     },
     {
-      "path": "scripts/audit.ts",
-      "policy": "SYNC",
-      "pass": "SYNC_IF_NEWER: scripts/",
-      "verdict": "ADOPT",
-      "detail": "2.55.0 → 2.56.0 — version-gated delivery over the delivered baseline",
-      "severity": "INFO"
-    },
-    {
-      "path": "scripts/compile-tokens.ts",
-      "policy": "SYNC",
-      "pass": "SYNC_IF_NEWER: scripts/",
-      "verdict": "ADOPT",
-      "detail": "1.2.0 → 1.3.0 — version-gated delivery over the delivered baseline",
-      "severity": "INFO"
-    },
-    {
-      "path": "scripts/design-lint.ts",
-      "policy": "SYNC",
-      "pass": "SYNC_IF_NEWER: scripts/",
-      "verdict": "ADOPT",
-      "detail": "2.2.0 → 2.3.0 — version-gated delivery over the delivered baseline",
-      "severity": "INFO"
-    },
-    {
       "path": "scripts/dev-sync.ts",
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.31.0 → 1.32.0 — version-gated delivery over the delivered baseline",
+      "detail": "1.32.0 → 1.33.0 — version-gated delivery over the delivered baseline",
+      "baseline": {
+        "hash": "c462de64594e5154202116806d7bb0b8ac389e8d758e92b2e9d692164970d3be",
+        "templateVersion": "0.22.0"
+      },
       "severity": "INFO"
     },
     {
-      "path": "scripts/helpers/design-lint-roots.ts",
-      "policy": "SYNC",
-      "pass": "SYNC_IF_NEWER: scripts/",
-      "verdict": "NEW",
-      "detail": "delivered (none) → 1.0.0",
-      "severity": "INFO"
-    },
-    {
-      "path": "scripts/helpers/pre-commit-script-gate.ts",
-      "policy": "SYNC",
-      "pass": "SYNC_IF_NEWER: scripts/",
-      "verdict": "NEW",
-      "detail": "delivered (none) → 1.1.0",
-      "severity": "INFO"
-    },
-    {
-      "path": "scripts/helpers/theme-token-policy.ts",
-      "policy": "SYNC",
-      "pass": "SYNC_IF_NEWER: scripts/",
-      "verdict": "NEW",
-      "detail": "delivered (none) → 1.0.0",
-      "severity": "INFO"
-    },
-    {
-      "path": "scripts/helpers/upgrade-versions.ts",
+      "path": "scripts/generate-version-manifest.ts",
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.0.2 → 1.1.0 — version-gated delivery over the delivered baseline",
+      "detail": "1.10.1 → 1.10.2 — version-gated delivery over the delivered baseline",
       "severity": "INFO"
     },
     {
-      "path": "scripts/hooks/pre-commit.ts",
+      "path": "scripts/helpers/commit-message.ts",
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.9.0 → 1.11.0 — version-gated delivery over the delivered baseline",
+      "detail": "1.1.0 → 1.1.1 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/helpers/scaffold-markers.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.8.0 → 1.9.0 — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/lib/managed-block-merge.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.4.0 → 1.5.0 — version-gated delivery over the delivered baseline",
       "severity": "INFO"
     },
     {
@@ -347,7 +679,11 @@
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.0.0 → 1.1.0 — version-gated delivery over the delivered baseline",
+      "detail": "1.1.0 → 1.2.0 — version-gated delivery over the delivered baseline",
+      "baseline": {
+        "hash": "b4cc6399b5bdc08a98c7e3c298eb64915075333bff60cbf3497e0f1033690c0f",
+        "templateVersion": "0.22.0"
+      },
       "severity": "INFO"
     },
     {
@@ -355,15 +691,19 @@
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.22.0 → 1.25.0 — version-gated delivery over the delivered baseline",
+      "detail": "1.25.0 → 1.30.0 — version-gated delivery over the delivered baseline",
+      "baseline": {
+        "hash": "b3924b25e36de9e9726ff629eb7c9da642cdd0b8c4357c08069592c470bb7115",
+        "templateVersion": "0.22.0"
+      },
       "severity": "INFO"
     },
     {
-      "path": "scripts/validate-agents.ts",
+      "path": "scripts/test-runner.ts",
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.4.0 → 1.4.1 — version-gated delivery over the delivered baseline",
+      "detail": "1.5.0 → 1.6.0 — version-gated delivery over the delivered baseline",
       "severity": "INFO"
     },
     {
@@ -371,23 +711,11 @@
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.15.0 → 1.16.0 — version-gated delivery over the delivered baseline",
-      "severity": "INFO"
-    },
-    {
-      "path": "scripts/validate-model-registry.ts",
-      "policy": "SYNC",
-      "pass": "SYNC_IF_NEWER: scripts/",
-      "verdict": "ADOPT",
-      "detail": "2.0.0 → 2.1.0 — version-gated delivery over the delivered baseline",
-      "severity": "INFO"
-    },
-    {
-      "path": "scripts/validate-skills.ts",
-      "policy": "SYNC",
-      "pass": "SYNC_IF_NEWER: scripts/",
-      "verdict": "ADOPT",
-      "detail": "1.5.1 → 1.5.2 — version-gated delivery over the delivered baseline",
+      "detail": "1.16.0 → 1.16.1 — version-gated delivery over the delivered baseline",
+      "baseline": {
+        "hash": "c054a9c36571396d4393f3a8a26777458e20c6a91e04b755deb6aebad6f483cb",
+        "templateVersion": "0.22.0"
+      },
       "severity": "INFO"
     },
     {
@@ -395,15 +723,11 @@
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.60.0 → 1.62.0 — version-gated delivery over the delivered baseline",
-      "severity": "INFO"
-    },
-    {
-      "path": "scripts/verify-readme-sync.ts",
-      "policy": "SYNC",
-      "pass": "SYNC_IF_NEWER: scripts/",
-      "verdict": "ADOPT",
-      "detail": "1.4.1 → 1.5.0 — version-gated delivery over the delivered baseline",
+      "detail": "1.62.0 → 1.63.0 — version-gated delivery over the delivered baseline",
+      "baseline": {
+        "hash": "e20fab8f82eb158a0b04f055d8beee6b4ccd44f5994f23e210f889165e2e0f04",
+        "templateVersion": "0.22.0"
+      },
       "severity": "INFO"
     },
     {
@@ -418,8 +742,24 @@
       "path": "agents/i18n-specialist.md",
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: agents/",
-      "verdict": "ADOPT",
-      "detail": "1.0.0 → 1.3.0 — version-gated delivery over the delivered baseline (lifecycle block preserved)",
+      "verdict": "DRIFT_RESTORED",
+      "detail": "1.3.0 equal-version content drift — restored to canonical (ADR-0085 D3)",
+      "baseline": {
+        "hash": "5f06f176497b71af7cd3101a57d427b36e2a07cbcfecd461da7b18b22e76a243",
+        "templateVersion": "0.22.0"
+      },
+      "severity": "WARN"
+    },
+    {
+      "path": "agents/i18n-specialist.md",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: agents/",
+      "verdict": "STUB_VERSION_BUMP_ADVICE",
+      "detail": "stub-owned fields changed template-side without a stub `version` bump — bump the stub version in the port PR so future changes re-deliver as version-gated ADOPT (design D9/Q5, advisory)",
+      "baseline": {
+        "hash": "5f06f176497b71af7cd3101a57d427b36e2a07cbcfecd461da7b18b22e76a243",
+        "templateVersion": "0.22.0"
+      },
       "severity": "INFO"
     },
     {
@@ -647,6 +987,14 @@
       "severity": "INFO"
     },
     {
+      "path": "docs/workspace-schema.json",
+      "policy": "SYNC",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "ADOPT",
+      "detail": "(content changed) — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
       "path": "docs/lifecycle/skills/i18n-formatting.md",
       "policy": "WORKSPACE",
       "pass": "TEMPLATE TREE SYNC",
@@ -703,15 +1051,7 @@
       "severity": "INFO"
     },
     {
-      "path": "docs/governance/agents/workflows.md",
-      "policy": "SYNC",
-      "pass": "TEMPLATE TREE SYNC",
-      "verdict": "ADOPT",
-      "detail": "(content changed) — version-gated delivery over the delivered baseline",
-      "severity": "INFO"
-    },
-    {
-      "path": "docs/design-foundation.md",
+      "path": "docs/governance/agents/execution-plan-templates.md",
       "policy": "SYNC",
       "pass": "TEMPLATE TREE SYNC",
       "verdict": "ADOPT",
@@ -740,6 +1080,10 @@
       "pass": "DOCS_OVERWRITE",
       "verdict": "ADOPT",
       "detail": "template copy delivered over the delivered baseline (version-gated)",
+      "baseline": {
+        "hash": "6424d80604638ae56523d66a6a3447b3bb14ec249afb20d2fe70f75bca30f87d",
+        "templateVersion": "0.22.0"
+      },
       "severity": "INFO"
     },
     {
@@ -774,5 +1118,6 @@
       "detail": "preserve-listed — never modified by the upgrade",
       "severity": "INFO"
     }
-  ]
+  ],
+  "tombstones": {}
 }
