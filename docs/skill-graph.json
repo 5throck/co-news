@@ -9,8 +9,8 @@
       "name": "fact-checker",
       "scope": "root",
       "capability": "fact-checker",
-      "content_hash": "df34e75dae560a37",
-      "version": "1.1.0",
+      "content_hash": "7fa9189535438c33",
+      "version": "1.1.1",
       "mirrors": [
         "agents/fact-checker.md"
       ]
@@ -22,8 +22,8 @@
       "name": "financial-analyst",
       "scope": "root",
       "capability": "financial-analyst",
-      "content_hash": "58a947f625a85634",
-      "version": "1.1.0",
+      "content_hash": "ee91d37a73c054e8",
+      "version": "1.1.1",
       "mirrors": [
         "agents/financial-analyst.md"
       ]
@@ -35,7 +35,7 @@
       "name": "i18n-specialist",
       "scope": "root",
       "capability": "i18n-specialist",
-      "content_hash": "612df92d7f8ecab1",
+      "content_hash": "17347bf82d7dbd07",
       "version": "1.1.0",
       "mirrors": [
         "agents/i18n-specialist.md"
@@ -48,8 +48,8 @@
       "name": "legal-researcher",
       "scope": "root",
       "capability": "legal-researcher",
-      "content_hash": "db3946fdac14fbc2",
-      "version": "1.1.0",
+      "content_hash": "848a32093a837542",
+      "version": "1.1.1",
       "mirrors": [
         "agents/legal-researcher.md"
       ]
@@ -61,7 +61,7 @@
       "name": "pm",
       "scope": "root",
       "capability": "pm",
-      "content_hash": "9c7a34985da0c3df",
+      "content_hash": "de83efed94deb593",
       "version": "1.1.0",
       "mirrors": [
         "agents/pm.md"
@@ -74,8 +74,8 @@
       "name": "reporter",
       "scope": "root",
       "capability": "reporter",
-      "content_hash": "e19efed923dd34d7",
-      "version": "1.1.0",
+      "content_hash": "65878f0348c38406",
+      "version": "1.1.1",
       "mirrors": [
         "agents/reporter.md"
       ]
@@ -87,8 +87,8 @@
       "name": "style-editor",
       "scope": "root",
       "capability": "style-editor",
-      "content_hash": "df622ca42a0ae624",
-      "version": "1.1.0",
+      "content_hash": "1b5131d0e3897f3c",
+      "version": "1.1.1",
       "mirrors": [
         "agents/style-editor.md"
       ]
@@ -100,8 +100,8 @@
       "name": "visual-editor",
       "scope": "root",
       "capability": "visual-editor",
-      "content_hash": "c68ed2841399d462",
-      "version": "1.1.0",
+      "content_hash": "45cab665825f5870",
+      "version": "1.1.1",
       "mirrors": [
         "agents/visual-editor.md"
       ]

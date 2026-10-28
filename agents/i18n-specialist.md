@@ -11,7 +11,6 @@ last_updated: 2026-10-28
 formal_name: I18N Specialist Agent
 role: specialist
 status: active
-model: inherit
 domain: _shared
 lifecycle:
   phase: production
