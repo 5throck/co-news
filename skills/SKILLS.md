@@ -64,6 +64,7 @@ Registry of the skills this template delivers: one row per `templates/common/ski
 | `ai-tell-reduction` | 1.0.0 | active | style-editor | 2026-08-10 | — | — |
 | `financial-infographic-svg` | 1.0.1 | active | visual-editor | 2026-08-24 | — | — |
 | `style-lint-checklist` | 1.0.1 | active | style-editor | 2026-08-26 | — | — |
+| `delegate-to-hub` | 1.0.1 | active | pm | 2026-11-02 | — | — |
 
 **Scope notes — registries intentionally absent from this seed:**
 
