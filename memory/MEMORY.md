@@ -4,10 +4,11 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-11-10](2026-11-10.md) | docs(guides): sweep dangling /meeting mentions — mirror workspace-root PR #1947 |
 | [2026-11-08](2026-11-08.md) | docs(skills): workspace sync (76 files) |
 | [2026-11-03](2026-11-03.md) | docs(skills): workspace sync (21 files) |
-| [2026-11-02](2026-11-02.md) | chore(templates): upgrade template delivery 0.26.0 -> 0.27.0 |
-| [2026-11-01](2026-11-01.md) | chore(templates): upgrade template delivery 0.25.0 -> 0.26.0 |
+| 2026-11-02 | chore(templates): upgrade template delivery 0.26.0 -> 0.27.0 |
+| 2026-11-01 | chore(templates): upgrade template delivery 0.25.0 -> 0.26.0 |
 | 2026-10-31 | chore(templates): upgrade template delivery 0.23.0 -> 0.25.0 (canary changelog heal) |
 | 2026-10-29 | chore: workspace sync (0 files) |
 | 2026-10-28 | chore: workspace sync (0 files) |
