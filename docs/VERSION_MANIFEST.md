@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-11-10T02:29:24.723Z
+**Generated**: 2026-11-17T02:32:02.688Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -19,15 +19,15 @@
 
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
-| fact-checker | agents/fact-checker.md | medium | claude-sonnet-5-5 | 2026-10-28 |
-| financial-analyst | agents/financial-analyst.md | medium | claude-sonnet-5-5 | 2026-10-28 |
-| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-07 |
-| legal-researcher | agents/legal-researcher.md | medium | claude-sonnet-5-5 | 2026-10-28 |
+| fact-checker | agents/fact-checker.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| financial-analyst | agents/financial-analyst.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| legal-researcher | agents/legal-researcher.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | pm | agents/pm.md | medium | inherit | 2026-10-28 |
 | README_ko | agents/README_ko.md | N/A | — | 2026-10-10 |
-| reporter | agents/reporter.md | medium | claude-sonnet-5-5 | 2026-10-28 |
-| style-editor | agents/style-editor.md | medium | claude-sonnet-5-5 | 2026-11-07 |
-| visual-editor | agents/visual-editor.md | medium | claude-sonnet-5-5 | 2026-10-28 |
+| reporter | agents/reporter.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| style-editor | agents/style-editor.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| visual-editor | agents/visual-editor.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 
 ---
 
