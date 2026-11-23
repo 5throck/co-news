@@ -19,7 +19,7 @@ Registry of the skills this template delivers: one row per `templates/common/ski
 |-------|---------|--------|-------|---------------|--------------|-------|
 | `agent-lifecycle-manager` | 1.4.0 | active | pm | 2026-11-06 | — | PM-led hiring/firing workflows + skill attach/detach rules |
 | `finishing-a-development-branch` | 1.0.2 | active | pm | 2026-11-08 | — | Workspace override — redirects branch completion to /sync (mirrored 2026-09-04 from .claude/skills) |
-| `meeting-facilitation` | 1.5.0 | active | pm | 2026-11-10 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
+| `meeting-facilitation` | 1.6.0 | active | pm | 2026-11-21 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
 | `project-review` | 1.3.2 | active | pm | 2026-10-08 | — | — |
 | `platform-command-lifecycle-manager` | 1.0.3 | active | pm | 2026-09-25 | — | Mirrored 2026-09-04 from .claude/skills |
 | `platform-skill-lifecycle-manager` | 1.0.3 | active | pm | 2026-11-08 | — | Mirrored 2026-09-04 from .claude/skills |
@@ -45,9 +45,9 @@ Registry of the skills this template delivers: one row per `templates/common/ski
 | `ci-triage` | 0.2.0 | active | pm | 2026-10-04 | — | CI failure triage and owner routing for scheduled health-check issues; merge-time CI healing loop |
 | `decision-record` | 1.1.0 | active | pm | 2026-08-25 | — | Decision record format for gate-moment rulings (Design Gate Row 0) captured as docs/decisions/DEC-YYYYMMDD-NN.md files |
 | `evidence-ledger` | 1.1.0 | active | pm | 2026-08-25 | — | Fixed-column evidence ledger tracing every claim a decision depends on to a source, reference, and verification state |
-| `handbook` | 0.6.0 | active | pm | 2026-09-20 | — | Document Production Workflow — searchable, themed handbook static sites (GitHub Pages); standalone, lecture-companion, and course modes |
+| `handbook` | 0.6.2 | active | pm | 2026-09-20 | — | Document Production Workflow — searchable, themed handbook static sites (GitHub Pages); standalone, lecture-companion, and course modes |
 | `handbook-sync-audit` | 1.0.5 | active | pm | 2026-08-29 | — | Verifies generated handbooks stay aligned with their sources: upstream content reflection, structural linkage, freshness |
-| `i18n-audit` | 1.0.1 | active | i18n-specialist | 2026-08-29 | — | Locale parity and glossary audit across locale files, with drift reporting and a parity certificate on success |
+| `i18n-audit` | 1.0.2 | active | i18n-specialist | 2026-11-19 | — | Locale parity and glossary audit across locale files, with drift reporting and a parity certificate on success |
 | `i18n-formatting` | 1.0.1 | active | i18n-specialist | 2026-08-24 | — | Locale-specific date/time, number, and currency formatting, units of measure, Korean-scale numerals, print paper sizes |
 | `i18n-layout` | 1.1.1 | active | i18n-specialist | 2026-11-06 | — | Text layout and encoding guidance: UTF-8, legacy code pages, BOM hazards, RTL/bidi, script-specific fonts |
 | `i18n-locale-config` | 1.0.1 | active | i18n-specialist | 2026-08-24 | — | BCP 47 locale IDs, language-vs-country doctrine, collation order, timezone handling, region/language matrix |
