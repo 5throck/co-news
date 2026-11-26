@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-11-26T04:51:02.445Z
+**Generated**: 2026-11-26T05:52:35.105Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -26,7 +26,7 @@
 | financial-analyst | agents/financial-analyst.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | legal-researcher | agents/legal-researcher.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| pm | agents/pm.md | medium | inherit | 2026-11-18 |
+| pm | agents/pm.md | medium | inherit | 2026-11-26 |
 | public-data-analyst | agents/public-data-analyst.md | medium | claude-sonnet-5-5 | 2026-11-18 |
 | reporter | agents/reporter.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | style-editor | agents/style-editor.md | medium | claude-sonnet-5-5 | 2026-11-10 |
