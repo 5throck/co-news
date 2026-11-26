@@ -24,7 +24,7 @@
 | `root/financial-infographic-svg` | L3 | 1.0.1 | root/visual-editor | — | — | — | — |
 | `root/financial-journalism-style` | L3 | 1.0.0 | root/reporter, root/style-editor | — | root/ai-tell-reduction (composes_with), root/financial-narrative-brief (composes_with), root/source-verification-ledger (composes_with) | — | — |
 | `root/financial-narrative-brief` | L3 | 1.0.1 | root/financial-analyst | — | root/source-verification-ledger (follows) | — | — |
-| `root/finishing-a-development-branch` | L3 | 1.0.3 | — | — | — | — | — |
+| `root/finishing-a-development-branch` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/gateguard` | L3 | 1.0.2 | root/automation-engineer | — | — | — | — |
 | `root/handbook` | L3 | 0.6.2 | — | — | — | — | — |
 | `root/handbook-sync-audit` | L3 | 1.0.5 | — | — | — | — | — |
@@ -39,8 +39,8 @@
 | `root/k-law` | L3 | 1.0.3 | root/public-data-analyst | — | root/k-dart, root/k-kosis | — | — |
 | `root/k-opendata` | L3 | 1.2.3 | root/public-data-analyst | — | root/k-ecos (composes_with), root/k-kosis | — | — |
 | `root/meeting-facilitation` | L3 | 1.6.0 | — | — | — | — | — |
-| `root/platform-command-lifecycle-manager` | L3 | 1.0.3 | — | — | — | — | — |
-| `root/platform-skill-lifecycle-manager` | L3 | 1.0.3 | — | — | — | — | — |
+| `root/platform-command-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
+| `root/platform-skill-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/project-review` | L3 | 1.3.2 | — | — | — | — | — |
 | `root/research-analysis` | L3 | 1.0.2 | — | — | root/documentation-writing (enables) | — | — |
 | `root/script-lifecycle-manager` | L3 | 1.2.3 | root/automation-engineer | — | — | — | — |
