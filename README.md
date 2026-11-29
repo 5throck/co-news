@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-content_hash: 832085180d97fb34937c5f68346354f8fb74f6203ed702dcf5b99a6b240a623f
+content_hash: fce5ac9227e496ded475c94216fdaf50ed2a50b774feabab6ad9abff0ab101f9
 ---
 
 # co-news
@@ -36,21 +36,89 @@ Your partners consist of specialized agents, each with a distinct role. The **Pr
 | Agent | Role | Tier | Model |
 |-------|------|------|-------|
 | **PM** | Project Manager — workflow orchestration, dispatch, quality gates | medium | inherit |
-| **fact-checker** | Fact-checker - the newsroom's citation gatekeeper | medium | inherit |
-| **financial-analyst** | Financial analyst - runs the k-dart skill against DART filings (KR country profile) to produce articl | medium | inherit |
-| **legal-researcher** | Legal researcher - runs the k-law skill against the National Law Information Cen | medium | inherit |
-| **reporter** | Reporter - drafts the article headline, lead, and body strictly from the fact-ch | medium | inherit |
-| **style-editor** | Style editor - runs the AI-tell reduction pass and house-style conformance pass  | medium | inherit |
-| **visual-editor** | Visual editor - turns the financial-analyst's narrative brief into inline SVG fi | medium | inherit |
+| **fact-checker** | Fact-checker — the newsroom's citation gatekeeper; 2+ independent sources per material claim, blocks handoff until the ledger is clean | medium | inherit |
+| **financial-analyst** | Financial analyst — runs the k-dart skill against DART filings (KR country profile) to produce article-ready narrative briefs, not valuation models | medium | inherit |
+| **legal-researcher** | Legal researcher — runs the k-law skill against the National Law Information Center (Commercial Act / precedents / administrative rules) to produce legal-context briefs | medium | inherit |
+| **reporter** | Reporter — drafts the headline, lead, and body strictly from the verified citation ledger and the analyst/researcher briefs | medium | inherit |
+| **style-editor** | Style editor — runs the AI-tell reduction pass and house-style conformance pass, then re-verifies every figure against the ledger | medium | inherit |
+| **visual-editor** | Visual editor — turns the narrative brief into inline SVG figures (waterfall, timeline, bar/line) with correct Korean unit formatting | medium | inherit |
 | **i18n-specialist** | Owns locale configuration, locale-specific formatting, and text layout guidance | medium | inherit |
 
-## Skills
+## Skills and Capabilities
 
-- **ai-tell-reduction**: 
-- **financial-infographic-svg**: 
-- **financial-journalism-style**: 
-- **financial-narrative-brief**: 
-- **source-verification-ledger**: 
+### Newsroom skills (variant-specific)
+
+| Skill | Purpose |
+|-------|---------|
+| **source-verification-ledger** | Fact-checker's verification discipline — every material claim traceable to 2+ independently verifiable sources before publish |
+| **financial-narrative-brief** | Converts raw k-dart DART data into an article-ready narrative brief (headline number, YoY/QoQ delta, context, disclosure citation) |
+| **financial-journalism-style** | House-style conventions for Korean business/finance journalism (economic-daily tone + IB/PE capital-markets tone) |
+| **style-lint-checklist** | Pre-publication lint pass encoding the style guide's top rules as pass/fail items; meaning-distortion findings block |
+| **ai-tell-reduction** | Reduces "AI-tell" patterns in generated prose so articles read as naturally human-written (Korean-primary; lighter general mode for other languages) |
+| **financial-infographic-svg** | Turns a narrative brief's structured data into inline SVG figures for complex financial concepts |
+
+### KR public-data skills (region-scoped)
+
+Used under the KR country profile in `docs/countries/`:
+
+- **k-dart** — FSS DART OpenAPI: corporate disclosures, financial statements, major reports
+- **k-law** — Korea Ministry of Government Legislation OpenAPI: statutes, precedents, ordinances
+- **k-ecos** — Bank of Korea ECOS: macro-financial statistics
+- **k-kosis** — KOSIS: national statistics tables
+- **k-krx** — KRX Data Marketplace: KOSPI/KOSDAQ market and stock data
+- **k-opendata** — Public Data Portal (data.go.kr) gateway for government datasets
+
+### Fleet skills (inherited from templates/common)
+
+Lifecycle gates (sync, gateguard, ci-triage, decision-record, evidence-ledger), i18n suite (i18n-audit/formatting/layout/locale-config), design suite (design-foundation, token-usage-lint, accessibility-audit), documentation suite (documentation-writing, api-documentation, handbook), and PM operations (meeting-facilitation, team-builder, agent/skill/script lifecycle managers). The authoritative registry with versions and owners is [`skills/SKILLS.md`](skills/SKILLS.md).
+
+## Automation and Scripts
+
+Roughly 75 registered TypeScript scripts, executed with Bun (`bun scripts/<name>.ts`). The authoritative registry is [`scripts/SCRIPTS.md`](scripts/SCRIPTS.md). Highlights:
+
+- `scripts/audit.ts` — the governance audit gate run by CI
+- `scripts/dev-sync.ts` — the `/sync` pipeline (lifecycle, audit, publish, commit, PR)
+- `scripts/test-runner.ts` — unit/integration/scenario test suites (drives CI)
+- `scripts/verify-readme-sync.ts` — README.md ↔ README_ko.md translation-hash parity gate
+- `scripts/generate-skill-graph.ts` / `verify-skill-graph.ts` — inter-skill relation graph ([docs/skill-graph.md](docs/skill-graph.md))
+- `scripts/agent-create.ts` … `agent-verify.ts`, `scripts/dispatch.ts` — team assembly and dispatch helpers
+
+## Testing and CI
+
+CI (`.github/workflows/ci.yml`) runs on PRs and pushes to `main`, plus manual `workflow_dispatch`:
+
+| Job | What it runs |
+|-----|--------------|
+| Documentation Audit | `bun scripts/audit.ts` |
+| Dependency Audit | vulnerability audit + `external-deps.json` manifest gate |
+| Secret Scan | gitleaks |
+| Unit Tests | `bun scripts/test-runner.ts all`, with an OS-matrix leg (`unit-tests-os`) |
+
+Superseded pull-request runs are cancelled automatically; pushes to `main` are never cancelled. Locally: `bun run test:unit`, `bun run test` (integration), `bun run test:e2e` (scenarios), `bun run test:full`. Test files are discovered from `scripts/tests/*.test.ts` and workspace suite globs (see `scripts/test-runner.ts`).
+
+## Documentation Map
+
+| Path | Contents |
+|------|----------|
+| `docs/context.md` | SSOT architecture, standards, and workflow (+ `co-news.context.md` variant context) |
+| `docs/countries/`, `docs/country-profiles.md` | Country profiles (KR: k-* skill wiring and locale defaults) |
+| `docs/phase-definitions.md` | Newsroom workflow phases (analysis → drafting → style → publish) |
+| `docs/corrections-workflow.md` | Post-publication corrections process |
+| `docs/financial-journalism-style-guide.md` | Full house-style guide |
+| `docs/procedure-schema-spec.md`, `docs/wire-format.md` | Procedure schema and data wire-format specs |
+| `docs/skill-graph.md` / `.json` | Inter-skill relations (ADR-0060) |
+| `docs/user-guide.md` (+ `_ko`) | Usage guide |
+| `docs/decisions/`, `docs/designs/`, `docs/governance/`, `docs/lifecycle/`, `docs/specs/`, `docs/standards/` | Governance and design artifacts |
+| `docs/VERSION_MANIFEST.md` | Declared SSOT for skills/scripts versions |
+
+## What's New (2026-11)
+
+- **Template sync v0.31.0** (2026-11-27) — 34 files delivered from the fleet template engine.
+- **Template sync v0.30.0** (2026-11-18) — 287-file delivery wave.
+- **Template sync v0.27.0** (2026-11-01) — 30 files.
+- **CI hardening** — manual `workflow_dispatch` parity (2026-10-31) and automatic cancellation of superseded PR runs (fleet test baseline design 2026-11-24 §4.9).
+- **k-dart 2.1.x** (2026-10-07) — corp_code fallback chain with cross-validation, financial-statement integrity checks, disclosure search presets, shared fetch gate (concurrency/backoff/daily budget).
+- **k-kosis skill promoted** (2026-10-07) — Korean national statistics, registered in `skills/SKILLS.md`.
 
 ## How to Collaborate
 
@@ -94,4 +162,4 @@ See `scripts/helpers/variant-governance-rules.ts` for promotion criteria.
 
 ---
 
-*Last Updated: 2026-10-07*
+*Last Updated: 2026-11-29*
