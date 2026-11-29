@@ -234,6 +234,46 @@
       "layer": "L3"
     },
     {
+      "id": "phase:root/1",
+      "type": "phase",
+      "layer": "L3",
+      "scope": "root",
+      "ordinal": 1,
+      "label": "Data & Legal Research"
+    },
+    {
+      "id": "phase:root/2",
+      "type": "phase",
+      "layer": "L3",
+      "scope": "root",
+      "ordinal": 2,
+      "label": "Fact Verification"
+    },
+    {
+      "id": "phase:root/3",
+      "type": "phase",
+      "layer": "L3",
+      "scope": "root",
+      "ordinal": 3,
+      "label": "Drafting"
+    },
+    {
+      "id": "phase:root/4",
+      "type": "phase",
+      "layer": "L3",
+      "scope": "root",
+      "ordinal": 4,
+      "label": "Style Pass"
+    },
+    {
+      "id": "phase:root/5",
+      "type": "phase",
+      "layer": "L3",
+      "scope": "root",
+      "ordinal": 5,
+      "label": "Visualization"
+    },
+    {
       "id": "procedure.co-news.editorial-finalization",
       "type": "procedure",
       "layer": "L3"
@@ -2383,6 +2423,12 @@
       }
     },
     {
+      "type": "phase",
+      "from": "skill:root/ai-tell-reduction",
+      "to": "phase:root/4",
+      "source": "skill_manifest"
+    },
+    {
       "type": "composes_with",
       "from": "skill:root/ai-tell-reduction",
       "to": "skill:root/financial-journalism-style",
@@ -2581,6 +2627,12 @@
       }
     },
     {
+      "type": "phase",
+      "from": "skill:root/financial-infographic-svg",
+      "to": "phase:root/5",
+      "source": "skill_manifest"
+    },
+    {
       "type": "references",
       "from": "skill:root/financial-infographic-svg",
       "to": "skill:root/financial-narrative-brief",
@@ -2623,6 +2675,18 @@
         "field": "required_skills",
         "index": 0
       }
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/financial-journalism-style",
+      "to": "phase:root/3",
+      "source": "skill_manifest"
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/financial-journalism-style",
+      "to": "phase:root/4",
+      "source": "skill_manifest"
     },
     {
       "type": "composes_with",
@@ -2676,6 +2740,12 @@
       "from": "skill:root/financial-narrative-brief",
       "to": "output_type.draft_article",
       "source": "procedure_schema"
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/financial-narrative-brief",
+      "to": "phase:root/1",
+      "source": "skill_manifest"
     },
     {
       "type": "references",
@@ -4813,6 +4883,12 @@
       "source": "procedure_schema"
     },
     {
+      "type": "phase",
+      "from": "skill:root/source-verification-ledger",
+      "to": "phase:root/2",
+      "source": "skill_manifest"
+    },
+    {
       "type": "references",
       "from": "skill:root/source-verification-ledger",
       "to": "skill:root/evidence-ledger",
@@ -4840,6 +4916,12 @@
         "field": "required_skills",
         "index": 2
       }
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/style-lint-checklist",
+      "to": "phase:root/4",
+      "source": "skill_manifest"
     },
     {
       "type": "references",
