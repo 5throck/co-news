@@ -12,7 +12,7 @@
 |--------------------|-------|---------|-------------------|--------|------------|--------|---------|
 | `root/accessibility-audit` | L3 | 1.1.2 | — | — | — | — | — |
 | `root/agent-lifecycle-manager` | L3 | 1.4.0 | — | — | root/skill-lifecycle-manager (composes_with) | — | — |
-| `root/ai-tell-reduction` | L3 | 1.0.0 | root/style-editor | — | root/financial-journalism-style (composes_with) | — | — |
+| `root/ai-tell-reduction` | L3 | 1.0.0 | root/style-editor | root/phase 4 | root/financial-journalism-style (composes_with) | — | — |
 | `root/api-documentation` | L3 | 1.0.2 | — | — | — | — | — |
 | `root/ci-triage` | L3 | 0.2.1 | root/automation-engineer | — | — | — | — |
 | `root/decision-record` | L3 | 1.2.0 | — | — | root/documentation-writing (composes_with), root/evidence-ledger (composes_with) | — | — |
@@ -21,9 +21,9 @@
 | `root/documentation-writing` | L3 | 1.0.3 | — | — | root/team-builder (composes_with) | — | — |
 | `root/evidence-ledger` | L3 | 1.2.0 | — | — | root/decision-record (composes_with), root/documentation-writing (follows), root/research-analysis (follows) | — | — |
 | `root/explain-me` | L3 | 1.0.1 | — | — | — | — | — |
-| `root/financial-infographic-svg` | L3 | 1.0.1 | root/visual-editor | — | — | — | — |
-| `root/financial-journalism-style` | L3 | 1.0.0 | root/reporter, root/style-editor | — | root/ai-tell-reduction (composes_with), root/financial-narrative-brief (composes_with), root/source-verification-ledger (composes_with) | — | — |
-| `root/financial-narrative-brief` | L3 | 1.0.1 | root/financial-analyst | — | root/source-verification-ledger (follows) | — | — |
+| `root/financial-infographic-svg` | L3 | 1.0.1 | root/visual-editor | root/phase 5 | — | — | — |
+| `root/financial-journalism-style` | L3 | 1.0.0 | root/reporter, root/style-editor | root/phase 3, root/phase 4 | root/ai-tell-reduction (composes_with), root/financial-narrative-brief (composes_with), root/source-verification-ledger (composes_with) | — | — |
+| `root/financial-narrative-brief` | L3 | 1.0.1 | root/financial-analyst | root/phase 1 | root/source-verification-ledger (follows) | — | — |
 | `root/finishing-a-development-branch` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/gateguard` | L3 | 1.0.2 | root/automation-engineer | — | — | — | — |
 | `root/handbook` | L3 | 0.6.2 | — | — | — | — | — |
@@ -48,9 +48,9 @@
 | `root/service-design` | L3 | 1.1.0 | — | — | root/accessibility-audit (follows), root/token-usage-lint (follows), root/ui-ux-design-intelligence (follows) | — | — |
 | `root/skill-lifecycle-manager` | L3 | 1.5.2 | — | — | root/script-lifecycle-manager (composes_with) | — | — |
 | `root/source-command-commit-push-pr` | L3 | 1.0.3 | — | — | — | — | — |
-| `root/source-verification-ledger` | L3 | 1.0.1 | root/fact-checker | — | — | — | — |
+| `root/source-verification-ledger` | L3 | 1.0.1 | root/fact-checker | root/phase 2 | — | — | — |
 | `root/standup-synthesizer` | L3 | 1.1.0 | — | — | — | — | — |
-| `root/style-lint-checklist` | L3 | 1.0.1 | root/style-editor | — | — | — | — |
+| `root/style-lint-checklist` | L3 | 1.0.1 | root/style-editor | root/phase 4 | — | — | — |
 | `root/sync` | L3 | 1.11.0 | root/automation-engineer | — | — | — | — |
 | `root/team-builder` | L3 | 1.2.0 | — | — | — | — | — |
 | `root/token-usage-lint` | L3 | 1.1.0 | — | — | root/ui-ux-design-intelligence (follows) | — | — |
@@ -63,6 +63,11 @@
 
 Skills used in specific lifecycle phases (from `variant.json` `skill_manifest`); phase numbering is per scope:
 
+- **root/phase 1** (Data & Legal Research): root/financial-narrative-brief
+- **root/phase 2** (Fact Verification): root/source-verification-ledger
+- **root/phase 3** (Drafting): root/financial-journalism-style
+- **root/phase 4** (Style Pass): root/ai-tell-reduction, root/financial-journalism-style, root/style-lint-checklist
+- **root/phase 5** (Visualization): root/financial-infographic-svg
 
 ## Edge Types
 
