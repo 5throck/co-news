@@ -113,24 +113,24 @@ Catalog table above — not skill references and not yet resolved as graph edges
 | Term | Layer | Referencing skills |
 |------|-------|--------------------|
 | `100대 통계지표` | L3 | `root/k-ecos` |
-| `balPayments` | L3 | `root/k-opendata` |
 | `ELW 일별매매정보` | L3 | `root/k-krx` |
 | `ESG` | L3 | `root/k-krx` |
 | `ESG 증권상품` | L3 | `root/k-krx` |
 | `ESG 지수` | L3 | `root/k-krx` |
 | `ETF 일별매매정보` | L3 | `root/k-krx` |
 | `ETN 일별매매정보` | L3 | `root/k-krx` |
+| `KOSDAQ 시리즈 일별시세정보` | L3 | `root/k-krx` |
+| `KOSPI 시리즈 일별시세정보` | L3 | `root/k-krx` |
+| `KRX 시리즈 일별시세정보` | L3 | `root/k-krx` |
+| `SERVICE_KEY_IS_NOT_REGISTERED_ERROR` | L3 | `root/k-opendata` |
+| `SERVICE_KEY_IS_NULL` | L3 | `root/k-opendata` |
+| `balPayments` | L3 | `root/k-opendata` |
 | `expDlr` | L3 | `root/k-opendata` |
 | `expWgt` | L3 | `root/k-opendata` |
 | `hsCd` | L3 | `root/k-opendata` |
 | `hsCode` | L3 | `root/k-opendata` |
 | `impDlr` | L3 | `root/k-opendata` |
 | `impWgt` | L3 | `root/k-opendata` |
-| `KOSDAQ 시리즈 일별시세정보` | L3 | `root/k-krx` |
-| `KOSPI 시리즈 일별시세정보` | L3 | `root/k-krx` |
-| `KRX 시리즈 일별시세정보` | L3 | `root/k-krx` |
-| `SERVICE_KEY_IS_NOT_REGISTERED_ERROR` | L3 | `root/k-opendata` |
-| `SERVICE_KEY_IS_NULL` | L3 | `root/k-opendata` |
 | `statCd` | L3 | `root/k-opendata` |
 | `statKor` | L3 | `root/k-opendata` |
 | `가구당월평균소득` | L3 | `root/k-ecos` |
@@ -283,7 +283,7 @@ No suggestions: no procedure step pairs one of these skills with an owning agent
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-30), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-12-01), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
 - **unused** (0 sessions in 90 days) (48): root/accessibility-audit, root/agent-lifecycle-manager, root/ai-tell-reduction, root/api-documentation, root/ci-triage, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/financial-infographic-svg, root/financial-journalism-style, root/financial-narrative-brief, root/finishing-a-development-branch, root/gateguard, root/handbook, root/handbook-sync-audit, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/meeting-facilitation, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis, root/script-lifecycle-manager, root/security-scan, root/service-design, root/skill-lifecycle-manager, root/source-command-commit-push-pr, root/source-verification-ledger, root/standup-synthesizer … and 8 more
