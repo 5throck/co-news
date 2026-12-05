@@ -1,3 +1,4 @@
+project_doc_max_bytes = 131072
 # Codex CLI workspace config — see docs/adr/0076-graft-fleet-integration.md and
 # docs/adr/0077-codex-platform-support.md.
 # Trail MCP is registered project-side; `trail mcp` resolves the repo root from the
