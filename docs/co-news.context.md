@@ -241,6 +241,6 @@ Key rules:
 
 ## Template Provenance
 
-- **Template-Version**: 0.32.2
+- **Template-Version**: 0.33.0
 - **Template-Variant**: co-news
 - **Target-Jurisdiction**: KR
