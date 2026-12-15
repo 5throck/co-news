@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-12-09T07:01:06.730Z
+**Generated**: deterministic (from the committed tree; provenance in git history)
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -26,7 +26,7 @@
 | financial-analyst | agents/financial-analyst.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | legal-researcher | agents/legal-researcher.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| pm | agents/pm.md | medium | inherit | 2026-12-04 |
+| pm | agents/pm.md | medium | inherit | 2026-12-09 |
 | public-data-analyst | agents/public-data-analyst.md | medium | claude-sonnet-5-5 | 2026-11-18 |
 | reporter | agents/reporter.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | style-editor | agents/style-editor.md | medium | claude-sonnet-5-5 | 2026-11-10 |
@@ -148,7 +148,7 @@
 | generate-raci.ts | 1.2.1 | scripts/generate-raci.ts | fs, js-yaml, path |
 | generate-skill-graph.ts | 2.3.2 | scripts/generate-skill-graph.ts | child_process, fs, path, url |
 | generate-skill-lifecycle-records.ts | 1.4.0 | scripts/generate-skill-lifecycle-records.ts | fs, js-yaml, path, url |
-| generate-version-manifest.ts | 1.14.1 | scripts/generate-version-manifest.ts | bun, child_process, fs, module, path |
+| generate-version-manifest.ts | 1.15.0 | scripts/generate-version-manifest.ts | bun, child_process, fs, module, path |
 | graph-delta-log.ts | 1.1.1 | scripts/graph-delta-log.ts | child_process, fs, path, url |
 | handbook-doctor.ts | 1.0.1 | scripts/handbook/handbook-doctor.ts | fs, path |
 | handbook-sync-audit.ts | 1.0.1 | scripts/handbook/handbook-sync-audit.ts | fs, path |
