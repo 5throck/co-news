@@ -257,7 +257,7 @@ Key rules:
 
 ---
 
-*co-news.context.md version: 1.0 — version footer added (T-012-adjacent hygiene pass) (2026-09-11)*
+*co-news.context.md version: 1.1*
 
 ## Template Provenance
 
