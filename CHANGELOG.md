@@ -3,6 +3,8 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
+- **[2026-12-16]**: chore(upgrade): template sync v0.34.0 (85 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.34.0)
+
 - **[2026-12-06]**: chore(upgrade): template sync v0.33.0 (17 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.33.0)
 
 - **[2026-12-06]**: chore(upgrade): template sync v0.32.2 (21 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.32.2)

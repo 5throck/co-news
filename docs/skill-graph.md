@@ -26,7 +26,7 @@
 | `root/financial-narrative-brief` | L3 | 1.0.1 | root/financial-analyst | root/phase 1 | root/source-verification-ledger (follows) | — | — |
 | `root/finishing-a-development-branch` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/gateguard` | L3 | 1.0.2 | root/automation-engineer | — | — | — | — |
-| `root/handbook` | L3 | 0.6.2 | — | — | — | — | — |
+| `root/handbook` | L3 | 0.8.0 | — | — | — | — | — |
 | `root/handbook-sync-audit` | L3 | 1.0.5 | — | — | — | — | — |
 | `root/i18n-audit` | L3 | 1.0.2 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-formatting` | L3 | 1.0.1 | root/i18n-specialist | — | — | — | — |
@@ -51,7 +51,7 @@
 | `root/source-verification-ledger` | L3 | 1.0.1 | root/fact-checker | root/phase 2 | — | — | — |
 | `root/standup-synthesizer` | L3 | 1.1.0 | — | — | — | — | — |
 | `root/style-lint-checklist` | L3 | 1.0.1 | root/style-editor | root/phase 4 | — | — | — |
-| `root/sync` | L3 | 1.12.0 | root/automation-engineer | — | — | — | — |
+| `root/sync` | L3 | 1.13.2 | root/automation-engineer | — | — | — | — |
 | `root/team-builder` | L3 | 1.2.0 | — | — | — | — | — |
 | `root/token-usage-lint` | L3 | 1.1.0 | — | — | root/ui-ux-design-intelligence (follows) | — | — |
 | `root/translate` | L3 | 1.0.3 | — | — | root/documentation-writing (composes_with) | — | — |
@@ -283,7 +283,7 @@ No suggestions: no procedure step pairs one of these skills with an owning agent
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-12-15), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-12-16), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
 - **unused** (0 sessions in 90 days) (48): root/accessibility-audit, root/agent-lifecycle-manager, root/ai-tell-reduction, root/api-documentation, root/ci-triage, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/financial-infographic-svg, root/financial-journalism-style, root/financial-narrative-brief, root/finishing-a-development-branch, root/gateguard, root/handbook, root/handbook-sync-audit, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/meeting-facilitation, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis, root/script-lifecycle-manager, root/security-scan, root/service-design, root/skill-lifecycle-manager, root/source-command-commit-push-pr, root/source-verification-ledger, root/standup-synthesizer … and 8 more
