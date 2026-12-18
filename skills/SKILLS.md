@@ -31,7 +31,7 @@ Registry of the skills this template delivers: one row per `templates/common/ski
 | `team-builder` | 1.2.0 | active | pm | 2026-10-26 | — | — |
 | `translate` | 1.0.3 | active | pm | 2026-08-24 | — | — |
 | `explain-me` | 1.0.1 | experimental | pm | 2026-08-03 | — | Single-file interactive HTML report generation. Inspired by beret21/reportme (MIT). Korean loanword data in references/loanword-refinements.json |
-| `design-foundation` | 1.1.1 | active | design-system-lead | 2026-11-12 | — | Style-neutral design system derivation framework: principles, decision record, 3-layer token architecture ([data-theme] theming). Spec: templates/common/docs/design-foundation.md |
+| `design-foundation` | 1.2.0 | active | design-system-lead | 2026-12-16 | — | Style-neutral design system derivation framework: principles, decision record, 3-layer token architecture ([data-theme] theming). Spec: templates/common/docs/design-foundation.md |
 | `zod-contract-gate` | 1.0.3 | active | contract-gate-engineer | 2026-11-12 | — | Defines Zod runtime schema validation patterns and contract safety rules |
 | `standup-synthesizer` | 1.1.0 | active | pm | 2026-11-06 | — | Daily standup digest synthesizer aggregating commits, issues, PRs, and blockers |
 | `api-documentation` | 1.0.2 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic REST/GraphQL/SDK documentation generation, not domain-specific |
@@ -54,7 +54,7 @@ Registry of the skills this template delivers: one row per `templates/common/ski
 | `k-dart` | 2.1.3 | active | public-data-analyst | 2026-08-09 | — | KR-scoped; pruned from region-neutral scaffolds. FSS DART OpenAPI queries: corporate disclosures, financial statements, major reports |
 | `k-ecos` | 1.0.1 | active | public-data-analyst | 2026-09-11 | — | KR-scoped; pruned from region-neutral scaffolds. Bank of Korea ECOS Open API: Korean macro-financial statistics |
 | `k-kosis` | 1.0.3 | active | public-data-analyst | 2026-08-23 | — | KR-scoped; pruned from region-neutral scaffolds. KOSIS Open API: Korean national statistics tables |
-| `k-krx` | 1.0.3 | active | public-data-analyst | 2026-09-11 | — | KR-scoped; pruned from region-neutral scaffolds. KRX Data Marketplace Open API: KOSPI/KOSDAQ market and stock data |
+| `k-krx` | 1.0.4 | active | public-data-analyst | 2026-12-18 | — | KR-scoped; pruned from region-neutral scaffolds. KRX Data Marketplace Open API: KOSPI/KOSDAQ market and stock data |
 | `k-law` | 1.0.3 | active | public-data-analyst | 2026-08-09 | — | KR-scoped; pruned from region-neutral scaffolds. Korea Ministry of Government Legislation Open API: statutes, precedents, ordinances |
 | `k-opendata` | 1.2.3 | active | public-data-analyst | 2026-09-03 | — | KR-scoped; pruned from region-neutral scaffolds. Korea Public Data Portal (data.go.kr) Open API gateway for government agency datasets |
 | `service-design` | 1.1.0 | active | pm | 2026-09-27 | — | Promoted from co-design (upgrade-path propagation per PM ruling 2026-09-27): customer journeys, service blueprints, touchpoint design; ADR-0068 diversity-profile review included |
