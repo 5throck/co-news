@@ -19,18 +19,18 @@
 
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
-| automation-engineer | agents/automation-engineer.md | medium | claude-sonnet-5-5 | 2026-11-18 |
-| contract-gate-engineer | agents/contract-gate-engineer.md | medium | claude-sonnet-5-5 | 2026-11-18 |
-| design-system-lead | agents/design-system-lead.md | medium | claude-sonnet-5-5 | 2026-11-18 |
-| fact-checker | agents/fact-checker.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| financial-analyst | agents/financial-analyst.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| legal-researcher | agents/legal-researcher.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| automation-engineer | agents/automation-engineer.md | medium | claude-sonnet-5-6 | 2026-11-18 |
+| contract-gate-engineer | agents/contract-gate-engineer.md | medium | claude-sonnet-5-6 | 2026-11-18 |
+| design-system-lead | agents/design-system-lead.md | medium | claude-sonnet-5-6 | 2026-11-18 |
+| fact-checker | agents/fact-checker.md | medium | claude-sonnet-5-6 | 2026-11-10 |
+| financial-analyst | agents/financial-analyst.md | medium | claude-sonnet-5-6 | 2026-11-10 |
+| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-6 | 2026-11-10 |
+| legal-researcher | agents/legal-researcher.md | medium | claude-sonnet-5-6 | 2026-11-10 |
 | pm | agents/pm.md | medium | inherit | 2026-12-21 |
-| public-data-analyst | agents/public-data-analyst.md | medium | claude-sonnet-5-5 | 2026-11-18 |
-| reporter | agents/reporter.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| style-editor | agents/style-editor.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| visual-editor | agents/visual-editor.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| public-data-analyst | agents/public-data-analyst.md | medium | claude-sonnet-5-6 | 2026-11-18 |
+| reporter | agents/reporter.md | medium | claude-sonnet-5-6 | 2026-11-10 |
+| style-editor | agents/style-editor.md | medium | claude-sonnet-5-6 | 2026-11-10 |
+| visual-editor | agents/visual-editor.md | medium | claude-sonnet-5-6 | 2026-11-10 |
 
 ---
 

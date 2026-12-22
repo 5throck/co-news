@@ -1,15 +1,18 @@
 {
   "schemaVersion": 2,
-  "timestamp": "2026-12-22T01:49:47.107Z",
+  "timestamp": "2026-12-22T08:28:25.413Z",
   "project": "co-news",
   "templateVersion": "0.35.1",
-  "templateSha": "896be4ea3ff7af0dc30664deffcaa1083edbe122",
-  "baseSha": "1a14fc722561d86c1300a0413cc82aaedefb338e",
+  "templateSha": "6955f885756af6fbfcb98fa5305436117cb0d1c6",
+  "baseSha": "d4f0c0986aba8e3003230614af5d08f62f2f06ef",
   "files": [
-    "scripts/SCRIPTS.md",
-    "scripts/dev-sync.ts",
-    "scripts/generate-skill-lifecycle-records.ts",
-    "scripts/skill-session-review.ts",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "docs/context.md",
+    "docs/governance/agents/execution-plan-templates.md",
+    "docs/user-guide.md",
+    "docs/user-guide_ko.md",
+    "docs/workspace-schema.json",
     "template-version.txt"
   ],
   "baselines": {
@@ -49,14 +52,14 @@
       "blob": "35b58de5f5e675740f6e4d1869f1beb380525089"
     },
     "AGENTS.md": {
-      "hash": "f809cff82e82890b32ddcb953f9246f89efaf4ca437ebf0733d09075ad07fb43",
+      "hash": "26ed286fd47a5ec52027b19383e28120ffe6b14c969ac0b669783fb09e6c773d",
       "templateVersion": "0.35.1",
-      "blob": "0574ac4d95abe35c02ca5b1b7fd6345437ac734e"
+      "blob": "957d5a853f6f4cf239230025cd5c206a0618df0a"
     },
     "CLAUDE.md": {
-      "hash": "74ec8cd23d2c75b0de850ec353bcff687252764fee1fd1b38bcb0a0165a6478b",
+      "hash": "b88e569b1f9d64dc14fe1e0cbcb42e430e453c651e37887f7192fa10434fce4a",
       "templateVersion": "0.35.1",
-      "blob": "2be19b62a2014b38e4a8a4722692702909e4ae29"
+      "blob": "7200a0f9e8eb7eefc1ccf8dd99fd8569f28d1be6"
     },
     "CODEX.md": {
       "hash": "b61abe4893efbb5acc9987216ef8d3a2c2c9c61e87dadf8441ec14ddb7fc97f6",
@@ -84,9 +87,14 @@
       "blob": "7cfc0e169efa8376f8741342d827ebb346cfbd10"
     },
     "docs/context.md": {
-      "hash": "bcfd922e805e0bc9d126972d20bbb9143ac43391b9a318860b136b16e4fb4696",
+      "hash": "84789a55fbb387ddde463152b7cfea92289e8b2114adb4232508abd899da8abe",
       "templateVersion": "0.35.1",
-      "blob": "78639d2a22e31a6add84a66a5e615ffada48d65d"
+      "blob": "aaa32764e0d5285eeef017ea5fd177723c5f2778"
+    },
+    "docs/governance/agents/execution-plan-templates.md": {
+      "hash": "f24871bfe720e0344264d0a9248dd7e5e0ef616642679ac70740026ddb28e6bb",
+      "templateVersion": "0.35.1",
+      "blob": "81fa65f302a9a09147cf1e76db6c3486892e0542"
     },
     "docs/phase-definitions.md": {
       "hash": "5fc924c83e3b627342d7e8f73d76f8531a19425c7671fd54fa189db65301555f",
@@ -97,6 +105,21 @@
       "hash": "f9ea13c1a5e458fc4db88f227da9982fa889f342a11be3d8a77cc5282d3d97e1",
       "templateVersion": "0.35.1",
       "blob": "9faba3c5bb16197509b7b11ea72ae249c7405a85"
+    },
+    "docs/user-guide.md": {
+      "hash": "951ca6d7194b72eac74c1bf242fd1f96af4d281902bf7ed0999d94014e98d659",
+      "templateVersion": "0.35.1",
+      "blob": "45e13657ebdb37f487ba9c7b65cd185ed0fad7f4"
+    },
+    "docs/user-guide_ko.md": {
+      "hash": "ac9b98ced8215e7393304617390a90cc0f6f1d7312bf4d9dd812dbccdb2aee31",
+      "templateVersion": "0.35.1",
+      "blob": "90fc4221ad278a27d4fa70d2c46413cb2a8c975c"
+    },
+    "docs/workspace-schema.json": {
+      "hash": "111883f51c28d9d8067b4f30759d0043599755e15288cca61d59b362a529cbab",
+      "templateVersion": "0.35.1",
+      "blob": "02248a440972ba41981942fcfe66f8a6a2a32676"
     },
     "scripts/dev-sync.ts": {
       "hash": "e51e64807ca1ceeb7b8472eaf58a01f9249a3c15d585e6f241833d38d01a8e16",
@@ -232,11 +255,6 @@
       "hash": "971c8bcb95a05e2603784d5e3154d196620f50f2a6445a587419fb70de7fa287",
       "templateVersion": "0.34.0",
       "blob": "46bfe0c88d2ed54c6eb79fd296f5660098e8dd99"
-    },
-    "docs/workspace-schema.json": {
-      "hash": "9be57df8eb36c38dcd0e965594a3ecfba663b4370989b2453a469eda1b2cf1b0",
-      "templateVersion": "0.34.0",
-      "blob": "8e2ef2ec755a7960dec4ff4d5f1f3b81bf8c3748"
     },
     "scripts/archive-memory.ts": {
       "hash": "bb00acc27e8af527af5893d79105ce434bf54666ead17781e7b6fc241f622f01",
@@ -537,16 +555,6 @@
       "hash": "3bf84b77cc07bce3fcbcaeafc37ec330c9ead8d1171774bd3d3396991625189d",
       "templateVersion": "0.34.0",
       "blob": "5aa664b28ea1af14acbaf11228523fadf28fe55c"
-    },
-    "docs/user-guide.md": {
-      "hash": "f112486eb6a47915d6a853956d4fc0014e603e5fca4d61930ef51b6f5da2414c",
-      "templateVersion": "0.34.0",
-      "blob": "4b99129c78211f217297baa0f14537b91b2c2b13"
-    },
-    "docs/user-guide_ko.md": {
-      "hash": "4bf3c03c4cc345ef87c84b94a990c1cafcd4cde207c174786f2fe4d86b328354",
-      "templateVersion": "0.34.0",
-      "blob": "773f22da81946fe71accb518e4456579f655a58f"
     },
     "scripts/dispatch-serial.ts": {
       "hash": "47e667a2bdb7928a03f0bc3e16d33841f92ff1b46db5b1fa3ce910a5c304d0db",
@@ -1149,11 +1157,6 @@
       "hash": "272527808a6a6172520d7b48fc954c36c703a45d99951c1670370a88d31ef392",
       "templateVersion": "0.30.0",
       "blob": "2782d5f174af8cabb41ecc6a0bce4146beebd22c"
-    },
-    "docs/governance/agents/execution-plan-templates.md": {
-      "hash": "7a36d707e42341786fad59b004d3391450140969cb1beda1d441e1859922156a",
-      "templateVersion": "0.30.0",
-      "blob": "38cbde395584cfbd3457174b1d85889bd65aa361"
     },
     "docs/governance/agents/workflows.md": {
       "hash": "904db8ef08542d56bcc2d833cb63c53ddb9ad14e9e603af93cb88ea6f37cfa74",
@@ -2344,6 +2347,38 @@
       "path": "CLAUDE.md",
       "policy": "MERGE_MANAGED",
       "pass": "MERGE",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative managed block restamped (template wins): COMMON-CLAUDE — project block diverged from the template and was restamped (10 line(s) → 10 line(s))",
+      "severity": "INFO"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative managed block restamped (template wins): COMMON-CLAUDE — project block diverged from the template and was restamped (9 line(s) → 9 line(s))",
+      "severity": "INFO"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative managed block restamped (template wins): COMMON-CLAUDE — project block diverged from the template and was restamped (30 line(s) → 30 line(s))",
+      "severity": "INFO"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative managed block restamped (template wins): COMMON-CLAUDE — project block diverged from the template and was restamped (10 line(s) → 10 line(s))",
+      "severity": "INFO"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
       "verdict": "MERGE",
       "detail": "managed-zone merge delivered (non-destructive union/insert)",
       "severity": "INFO"
@@ -2672,6 +2707,22 @@
       "path": "AGENTS.md",
       "policy": "MERGE_MANAGED",
       "pass": "DOCS_MERGE",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative managed block restamped (template wins): WORKSPACE-MANAGED:tier-model-mapping — project block diverged from the template and was restamped (5 line(s) → 5 line(s))",
+      "severity": "INFO"
+    },
+    {
+      "path": "AGENTS.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "DOCS_MERGE",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative managed block restamped (template wins): WORKSPACE-MANAGED:tier-model-mapping — project block diverged from the template and was restamped (3 line(s) → 3 line(s))",
+      "severity": "INFO"
+    },
+    {
+      "path": "AGENTS.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "DOCS_MERGE",
       "verdict": "MERGE",
       "detail": "managed-zone merge delivered (non-destructive union/insert)",
       "severity": "INFO"
@@ -2711,45 +2762,6 @@
       "pass": "PRESERVE",
       "verdict": "SKIP",
       "detail": "preserve-listed — never modified by the upgrade",
-      "severity": "INFO"
-    },
-    {
-      "path": "scripts/dev-sync.ts",
-      "policy": "SYNC",
-      "pass": "SYNC_IF_NEWER: scripts/",
-      "verdict": "ADOPT",
-      "detail": "1.67.5 → 1.67.6 — version-gated delivery over the delivered baseline",
-      "baseline": {
-        "hash": "ed3c10e5be73baeaa07fa8db4f5f3f9d8049a048450610ce9b4facaba4fb05d4",
-        "templateVersion": "0.35.1",
-        "blob": "c90de2b27211cea8f9aee9f2050e779fc04987de"
-      },
-      "severity": "INFO"
-    },
-    {
-      "path": "scripts/generate-skill-lifecycle-records.ts",
-      "policy": "SYNC",
-      "pass": "SYNC_IF_NEWER: scripts/",
-      "verdict": "ADOPT",
-      "detail": "1.5.1 → 1.5.2 — version-gated delivery over the delivered baseline",
-      "baseline": {
-        "hash": "493054a8b67b881a470763bb11de9ffe776c342a589f98f271c704728e9a9df9",
-        "templateVersion": "0.35.1",
-        "blob": "7854477d26f9db66db12646670840ac8b8d77e29"
-      },
-      "severity": "INFO"
-    },
-    {
-      "path": "scripts/skill-session-review.ts",
-      "policy": "SYNC",
-      "pass": "SYNC_IF_NEWER: scripts/",
-      "verdict": "ADOPT",
-      "detail": "1.5.1 → 1.5.2 — version-gated delivery over the delivered baseline",
-      "baseline": {
-        "hash": "86b564a8fd63048f92ac145497232d7c4afd7216f2af1ac46dfd3aae7cbe9cb8",
-        "templateVersion": "0.34.0",
-        "blob": "f03d983a394f80a8d09c0e60d653e548ec8eee90"
-      },
       "severity": "INFO"
     },
     {
@@ -3093,6 +3105,32 @@
       "severity": "INFO"
     },
     {
+      "path": "docs/user-guide.md",
+      "policy": "SYNC",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "ADOPT",
+      "detail": "(content changed) — version-gated delivery over the delivered baseline",
+      "baseline": {
+        "hash": "f112486eb6a47915d6a853956d4fc0014e603e5fca4d61930ef51b6f5da2414c",
+        "templateVersion": "0.34.0",
+        "blob": "4b99129c78211f217297baa0f14537b91b2c2b13"
+      },
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/user-guide_ko.md",
+      "policy": "SYNC",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "ADOPT",
+      "detail": "(content changed) — version-gated delivery over the delivered baseline",
+      "baseline": {
+        "hash": "4bf3c03c4cc345ef87c84b94a990c1cafcd4cde207c174786f2fe4d86b328354",
+        "templateVersion": "0.34.0",
+        "blob": "773f22da81946fe71accb518e4456579f655a58f"
+      },
+      "severity": "INFO"
+    },
+    {
       "path": "variant.json",
       "policy": "ADD_IF_MISSING",
       "pass": "TEMPLATE TREE SYNC",
@@ -3120,8 +3158,8 @@
       "path": "docs/context.md",
       "policy": "SYNC",
       "pass": "TEMPLATE TREE SYNC",
-      "verdict": "SYNC_TEMPLATE_ADVANCE",
-      "detail": "same footer version, project file still equals its delivered baseline (hash match) — the un-bumped template edit delivers verbatim (noteDelivered refreshes the baseline row)",
+      "verdict": "ADOPT",
+      "detail": "v2.34 → v2.35 — version-gated delivery over the delivered baseline",
       "baseline": {
         "hash": "bcfd922e805e0bc9d126972d20bbb9143ac43391b9a318860b136b16e4fb4696",
         "templateVersion": "0.35.1",
@@ -3136,6 +3174,174 @@
       "verdict": "SEED_SKIP",
       "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
       "severity": "INFO"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "MERGE",
+      "detail": "schema merge — landed: —; preserved: —; landed template deltas: 4; template changes withheld (project-wins): 16",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative vocabulary landed (template wins): models.claude.high — project \"claude-opus-5-5\" vs template \"claude-opus-5-6\"",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative vocabulary landed (template wins): models.claude.medium — project \"claude-sonnet-5-5\" vs template \"claude-sonnet-5-6\"",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative vocabulary landed (template wins): models.hermes.high — project \"claude-opus-5-5\" vs template \"claude-opus-5-6\"",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative vocabulary landed (template wins): models.hermes.medium — project \"claude-sonnet-5-5\" vs template \"claude-sonnet-5-6\"",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): _notes.root_allowlist_divergence — project \"This L1 copy intentionally diverges from the workspace-root docs/workspace-schema.json: CONSTITUTION.md is absent from… (469 chars) vs template \"This L1 copy intentionally diverges from the workspace-root docs/workspace-schema.json in two sanctioned deltas: (1) C… (843 chars)",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): rootAllowlist.files — project [\".git\",\"package.json\",\"bunfig.toml\",\"package-lock.json\",\"bun.lockb\",\"bun.lock\",\"tsconfig.json\",\".gitignore\",\".gitattri… (502 chars) vs template [\".git\",\"package.json\",\"bunfig.toml\",\"package-lock.json\",\"bun.lockb\",\"bun.lock\",\"tsconfig.json\",\"biome.json\",\".gitignor… (587 chars)",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): rootAllowlist.dirs — project [\".git\",\"scripts\",\"tests\",\"agents\",\"skills\",\"docs\",\"memory\",\"templates\",\"tickets\",\"schemas\",\".claude\",\".gemini\",\".githo… (624 chars) vs template [\".git\",\"scripts\",\"tests\",\"agents\",\"skills\",\"docs\",\"memory\",\"templates\",\"tickets\",\"schemas\",\".claude\",\".gemini\",\".githo… (633 chars)",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): variant_extensions.co-price.skill_manifest.description — project \"Optional variant skill manifest: named skill groups with descriptions and keepInVariant/prune hints consumed by the va… (155 chars) vs template \"Variant skill manifest: the skills the variant declares as skill_manifest.variant_specific[] — the shape every templat… (186 chars)",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): variant_extensions.co-price.skill_manifest.required_fields — project [\"name\",\"skills\"] vs template [\"variant_specific\"]",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): variant_extensions.co-price.skill_manifest.notes — project \"skills entries carry {name, description}; keepInVariant lists template-shipped skill dirs preserved during promotion p… (126 chars) vs template \"variant_specific[] entries carry name (required) plus the per-entry fields the fleet actually uses: layer (root | work… (858 chars)",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): variant_extensions.co-safety.script_manifest.optional_fields — project [\"hooks\"] vs template [\"hooks\",\"provision\"]",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): variant_extensions.co-safety.script_manifest.notes — project \"local maps script names to script_manifest entries; every declared path must exist and carry an @version header\" vs template \"local maps script names to script_manifest entries; every declared path must exist and carry an @version header. provi… (522 chars)",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): variant_extensions.co-safety.skill_manifest.description — project \"Optional variant skill manifest: named skill groups with descriptions and keepInVariant/prune hints consumed by the va… (155 chars) vs template \"Variant skill manifest: the skills the variant declares as skill_manifest.variant_specific[] — the shape every templat… (186 chars)",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): variant_extensions.co-safety.skill_manifest.required_fields — project [\"name\",\"skills\"] vs template [\"variant_specific\"]",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): variant_extensions.co-safety.skill_manifest.notes — project \"skills entries carry {name, description}; keepInVariant lists template-shipped skill dirs preserved during promotion p… (126 chars) vs template \"variant_specific[] entries carry name (required) plus the per-entry fields the fleet actually uses: layer (root | work… (858 chars)",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): designLint.scanRoots — project [\"templates/co-design/playground/src\"] vs template []",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): designLint.description — project \"Design-lint gate config (audit.ts checkDesignLint): token SSOT compliance scan roots for UI source; allowlist entries … (373 chars) vs template \"Design-lint gate config (audit.ts checkDesignLint): token SSOT compliance scan roots for UI source; allowlist entries … (828 chars)",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): hub_topology.version — project \"1.2.0\" vs template \"1.3.0\"",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): hub_topology.hubs — project [] vs template [{\"name\":\"co-security\",\"domain\":\"co-security\",\"hub_remote\":\"https://github.com/5throck/co-security.git\",\"capabilities\":… (1920 chars)",
+      "severity": "WARN"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): hub_topology.entries — project [{\"asset\":\"accessibility-audit\",\"domain\":\"co-design\",\"hub_variant\":\"co-design\",\"category\":\"hub-doctrine\",\"verticals\":[\"… (32502 chars) vs template [{\"asset\":\"accessibility-audit\",\"domain\":\"co-design\",\"hub_variant\":\"co-design\",\"category\":\"hub-doctrine\",\"verticals\":[\"… (35312 chars)",
+      "severity": "WARN"
     },
     {
       "path": "docs/lifecycle/agents/automation-engineer.md",
@@ -3511,6 +3717,19 @@
       "pass": "TEMPLATE TREE SYNC",
       "verdict": "SEED_SKIP",
       "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/governance/agents/execution-plan-templates.md",
+      "policy": "SYNC",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "ADOPT",
+      "detail": "(content changed) — version-gated delivery over the delivered baseline",
+      "baseline": {
+        "hash": "7a36d707e42341786fad59b004d3391450140969cb1beda1d441e1859922156a",
+        "templateVersion": "0.30.0",
+        "blob": "38cbde395584cfbd3457174b1d85889bd65aa361"
+      },
       "severity": "INFO"
     },
     {
