@@ -156,5 +156,11 @@
         "mcp"
       ]
     }
+  },
+  "general": {
+    "defaultApprovalMode": "default"
+  },
+  "security": {
+    "disableYoloMode": true
   }
 }
