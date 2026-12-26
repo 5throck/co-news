@@ -65,6 +65,7 @@ Registry of the skills this template delivers: one row per `templates/common/ski
 | `financial-infographic-svg` | 1.0.1 | active | visual-editor | 2026-08-24 | — | — |
 | `style-lint-checklist` | 1.0.1 | active | style-editor | 2026-08-26 | — | — |
 | `delegate-to-hub` | 1.2.0 | active | pm | 2026-12-06 | — | — |
+| `org-readiness-assessment` | 2.0.0 | active | pm | 2026-12-26 | — | — |
 
 **Scope notes — registries intentionally absent from this seed:**
 
