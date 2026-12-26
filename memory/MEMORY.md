@@ -4,6 +4,7 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-12-27](2026-12-27.md) | docs(skills): workspace sync (16 files) |
 | [2026-12-26](2026-12-26.md) | docs(skills): workspace sync (34 files) |
 | [2026-12-25](2026-12-25.md) | chore(scripts): workspace sync (22 files) |
 | [2026-12-23](2026-12-23.md) | chore: workspace sync (3 files) |
