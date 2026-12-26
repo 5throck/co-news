@@ -39,6 +39,7 @@
 | `root/k-law` | L3 | 1.0.3 | root/public-data-analyst | — | root/k-dart, root/k-kosis | — | — |
 | `root/k-opendata` | L3 | 1.2.3 | root/public-data-analyst | — | root/k-ecos (composes_with), root/k-kosis | — | — |
 | `root/meeting-facilitation` | L3 | 1.6.0 | — | — | — | — | — |
+| `root/org-readiness-assessment` | L3 | 2.0.0 | — | — | — | — | readiness-scores, capability-gap-analysis, change-mgmt-cost-estimates |
 | `root/platform-command-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/platform-skill-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/project-review` | L3 | 1.3.5 | — | — | — | — | — |
@@ -275,7 +276,7 @@ None — every capability has a single content hash.
 
 ## Skills Without `used_by` (G6)
 
-26 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
+27 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
 
 ### Suggested `required_by` agents (E4, report-only)
 
@@ -283,7 +284,7 @@ No suggestions: no procedure step pairs one of these skills with an owning agent
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-12-25), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-12-26), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
-- **unused** (0 sessions in 90 days) (48): root/accessibility-audit, root/agent-lifecycle-manager, root/ai-tell-reduction, root/api-documentation, root/ci-triage, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/financial-infographic-svg, root/financial-journalism-style, root/financial-narrative-brief, root/finishing-a-development-branch, root/gateguard, root/handbook, root/handbook-sync-audit, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/meeting-facilitation, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis, root/script-lifecycle-manager, root/security-scan, root/service-design, root/skill-lifecycle-manager, root/source-command-commit-push-pr, root/source-verification-ledger, root/standup-synthesizer … and 8 more
+- **unused** (0 sessions in 90 days) (49): root/accessibility-audit, root/agent-lifecycle-manager, root/ai-tell-reduction, root/api-documentation, root/ci-triage, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/financial-infographic-svg, root/financial-journalism-style, root/financial-narrative-brief, root/finishing-a-development-branch, root/gateguard, root/handbook, root/handbook-sync-audit, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/meeting-facilitation, root/org-readiness-assessment, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis, root/script-lifecycle-manager, root/security-scan, root/service-design, root/skill-lifecycle-manager, root/source-command-commit-push-pr, root/source-verification-ledger … and 9 more

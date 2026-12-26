@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-content_hash: fce5ac9227e496ded475c94216fdaf50ed2a50b774feabab6ad9abff0ab101f9
+content_hash: c8bdafec1c18a60fe9fd2e43fe0ccc9cffd99535fa5d4e6aafca41543895f6d8
 ---
 
 # co-news
@@ -162,4 +162,20 @@ See `scripts/helpers/variant-governance-rules.ts` for promotion criteria.
 
 ---
 
-*Last Updated: 2026-11-29*
+*Last Updated: 2026-12-27*
+
+<!-- COMMON-DISCLAIMER:START sha256=e6f3ca246d9f -->
+### Responsibility and Disclaimer
+
+The workspace template used here is a tool. Its outputs support decisions. They are not professional advice.
+
+The individual or company that adopts the template is responsible for:
+
+- how the template and its outputs are used
+- how data is collected, stored, processed and shared
+- compliance with applicable laws and regulations
+- the permits and licenses that its activities need
+- every decision made with or without its outputs
+
+Warranty and liability terms are in the LICENSE file.
+<!-- COMMON-DISCLAIMER:END -->
